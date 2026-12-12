@@ -769,9 +769,15 @@ body.kn-page a {
 
 .kn-hero-banner-bg {
   position: absolute;
-  inset: -2% 0;
+  inset: 0;
   z-index: 0;
-  will-change: transform;
+  background: #130D47 url("data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAADQBwCdASowACAAPsFMoUunpCMhsA1Q8BgJagCuT098MEB0n1pXYfGcPYxLwHqvXX2NxDVPx60JQrWwS4z6R18Yo122LRNiYAD+7Qqgu13FeLWi57YY4d93BG6XlilG/+YXHN6onuUkei9a55Fb6PskXjwsXSZ5VlIeXjTPseTX+h6HKeeYpeft0XHxgqAQfykrfJUjEKoSOzbsLFHKpesGJP+CK3DEUQjCwtTTTOdjrSAGUXhpI6/ih1IOzYaZZdkhtZicHmHL2DA4ESWngVQT5Xa60w3TYSKbWNBF9kz5IzRdbc0QYGr+ICXdfghLQNt4EhOV8IqprNplwc1fN3uKPqzyAzPDCOdeILEm6BQl6AEvY7G09orIiYe7llZ+H/AAAA==") 72% 22% / cover no-repeat;
+}
+
+.kn-hero-banner-bg picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .kn-hero-img-art {
@@ -781,32 +787,21 @@ body.kn-page a {
   height: 100% !important;
   object-fit: cover;
   object-position: 72% 22%;
-  animation: kn-hero-breathe 1.6s var(--kn-ease) forwards;
+  image-rendering: -webkit-optimize-contrast;
 }
 
 .kn-hero-banner-scrim {
   position: absolute;
   inset: 0;
   z-index: 1;
-  opacity: 0;
+  opacity: 1;
   background: linear-gradient(
     96deg,
-    rgba(15, 10, 56, 0.96) 0%,
-    rgba(19, 13, 71, 0.88) 38%,
-    rgba(19, 13, 71, 0.44) 64%,
-    rgba(19, 13, 71, 0.08) 100%
+    rgba(15, 10, 56, 0.94) 0%,
+    rgba(19, 13, 71, 0.84) 36%,
+    rgba(19, 13, 71, 0.34) 60%,
+    rgba(19, 13, 71, 0.02) 100%
   );
-  animation: kn-scrim-in 0.75s var(--kn-ease) 0.35s forwards;
-}
-
-@keyframes kn-scrim-in {
-  from { opacity: 0; }
-  to   { opacity: 1; }
-}
-
-@keyframes kn-hero-breathe {
-  from { transform: scale(1.04); }
-  to   { transform: scale(1); }
 }
 
 /* Direct high-contrast text right on the natural deep-indigo sky — ZERO white box */

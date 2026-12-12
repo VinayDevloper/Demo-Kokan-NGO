@@ -7,11 +7,17 @@
   <title>Kokan NGO India | Empowering Children, Women &amp; Rural Communities Since 2012</title>
   <meta name="description" content="Kokan NGO India is a 7-time National Award-winning grassroots NGO empowering 14,70,152+ underprivileged children, women, and rural communities across 12 Indian states. Donate with 80G tax benefit.">
   <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preload" as="image" type="image/avif" imagesrcset="assets/images/home/hero-bg-mobile.avif 960w, assets/images/home/hero-bg-desktop.avif 1920w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </noscript>
 </head>
 <body class="kn-page">
   <a href="#mainContent" class="kn-skip-link">Skip to main content</a>
@@ -273,7 +279,11 @@
          ==================================================================== -->
     <section class="kn-hero-banner" aria-label="Kokan NGO India Mission Hero">
       <div class="kn-hero-banner-bg" aria-hidden="true">
-        <img src="assets/images/subpages/f40470c4_2.png" alt="" class="kn-hero-img-art">
+        <picture>
+          <source type="image/avif" srcset="assets/images/home/hero-bg-mobile.avif 960w, assets/images/home/hero-bg-desktop.avif 1920w" sizes="100vw">
+          <source type="image/webp" srcset="assets/images/home/hero-bg-mobile.webp 960w, assets/images/home/hero-bg-desktop.webp 1920w" sizes="100vw">
+          <img src="assets/images/home/hero-bg-desktop.jpg" alt="" class="kn-hero-img-art" width="1920" height="1280" loading="eager" decoding="sync" fetchpriority="high">
+        </picture>
       </div>
       <div class="kn-hero-banner-scrim" aria-hidden="true"></div>
 
@@ -324,7 +334,7 @@
     <section class="kn-hero-action-strip" aria-label="Quick Donation Bar">
       <div class="kn-strip-urgent">
         <div class="kn-strip-urgent-left">
-          <img src="assets/images/subpages/2cc37895_g2.jpg" alt="Students holding new Kokan NGO school bags" class="kn-strip-thumb">
+          <img src="assets/images/home/strip-thumb-opt.webp" alt="Students holding new Kokan NGO school bags" class="kn-strip-thumb" width="64" height="64" decoding="async">
           <div>
             <strong>URGENT: School Kit &amp; Hunger Relief Drive</strong>
             <span>₹635 equips 1 student for school · ₹1,500 feeds 20 children</span>
@@ -486,7 +496,7 @@
 
           <article class="kn-campaign-card kn-reveal kn-reveal-d1">
             <div class="kn-campaign-media">
-              <img src="assets/images/subpages/d1ca6220_1.png" alt="Smiling girl holding nutritious meal from Feed One Feed All" loading="lazy">
+              <img src="assets/images/home/saksham-hero-opt.webp" alt="Smiling girl holding nutritious meal from Feed One Feed All" loading="lazy" decoding="async">
               <div class="kn-badge-row">
                 <span class="kn-tag kn-tag--urgent"><i class="fa-solid fa-fire"></i> URGENT</span>
                 <span class="kn-tag kn-tag--indigo">Hunger Relief</span>
