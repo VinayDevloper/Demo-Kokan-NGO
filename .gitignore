@@ -4,3 +4,4 @@ desktop.ini
 *.log
 visual reference For NGO/
 node_modules/
+dist/

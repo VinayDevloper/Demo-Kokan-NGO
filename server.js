@@ -10,6 +10,8 @@ const BLOCKED_PATHS = new Set([
   '/package.json',
   '/package-lock.json',
   '/metadata.json',
+  '/vercel.json',
+  '/bun.lock',
 ]);
 
 app.use((req, res, next) => {
@@ -17,6 +19,8 @@ app.use((req, res, next) => {
   if (
     BLOCKED_PATHS.has(reqPath) ||
     reqPath.startsWith('/node_modules') ||
+    reqPath.startsWith('/scripts') ||
+    reqPath.startsWith('/dist') ||
     reqPath.split('/').some((seg) => seg.startsWith('.'))
   ) {
     return res.status(404).send('Not Found');
@@ -35,6 +39,10 @@ app.get('/', (_req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
-app.listen(PORT, HOST, () => {
-  console.log(`Static server listening on http://${HOST}:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, HOST, () => {
+    console.log(`Static server listening on http://${HOST}:${PORT}`);
+  });
+}
+
+module.exports = app;
