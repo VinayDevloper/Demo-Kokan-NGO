@@ -14,7 +14,7 @@ let htmlCount = 0;
 for (const entry of entries) {
   if (!entry.isFile()) continue;
   const name = entry.name;
-  if (name.endsWith('.html') || name === 'styles.css' || name === 'script.js') {
+  if (name.endsWith('.html') || name === 'styles.css' || name === 'script.js' || name === 'robots.txt') {
     fs.copyFileSync(path.join(ROOT, name), path.join(DIST, name));
     if (name.endsWith('.html')) htmlCount += 1;
   }

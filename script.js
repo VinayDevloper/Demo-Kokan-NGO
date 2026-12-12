@@ -293,6 +293,11 @@
     };
 
     root.innerHTML = `
+      <div class="kn-pay-preview-banner" role="status">
+        <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+        <span><strong>UI Preview Only — Payments Disabled:</strong> You can explore the complete donation layout below, but no payment gateway is connected and no real transaction can occur.</span>
+      </div>
+
       <div class="kn-stepper" role="tablist" aria-label="Donation Steps">
         <div class="kn-step-pill is-active" data-step-ind="1">
           <span class="kn-step-num">1</span>
@@ -304,7 +309,7 @@
         </div>
         <div class="kn-step-pill" data-step-ind="3">
           <span class="kn-step-num">3</span>
-          <span>Confirm &amp; Pay</span>
+          <span>Review UI</span>
         </div>
       </div>
 
@@ -449,65 +454,58 @@
           <button type="button" class="kn-btn kn-btn--ghost" data-back-3>
             <i class="fa-solid fa-arrow-left"></i> Edit
           </button>
-          <button type="button" class="kn-btn kn-btn--primary" style="flex:1;" data-pay-submit>
-            <i class="fa-solid fa-lock"></i>
-            <span data-pay-btn-label>Complete Secure Donation</span>
+          <button type="button" class="kn-btn kn-btn--preview-lock" style="flex:1;" data-pay-submit>
+            <i class="fa-solid fa-ban"></i>
+            <span data-pay-btn-label>Payment Disabled (UI Preview)</span>
           </button>
         </div>
 
         <div class="kn-demo-controls">
-          Frontend UI Preview: <button type="button" class="kn-demo-link" data-simulate-fail>Simulate Payment Failure / Retry State</button>
+          Design Preview Only · No Gateway Connected · <button type="button" class="kn-demo-link" data-simulate-fail>Preview Error State UI</button>
         </div>
 
         <div class="kn-security-note">
-          <span><i class="fa-solid fa-lock"></i> 256-bit SSL Encrypted</span>
-          <span>• UPI / Cards / NetBanking / Easebuzz eNACH AutoPay</span>
-          <span>• 80G Tax Exempt</span>
+          <span><i class="fa-solid fa-shield-halved"></i> UI Layout Preview Only</span>
+          <span>• ₹0 Charged</span>
+          <span>• Live Payment Gateway Disconnected</span>
         </div>
       </div>
 
-      <!-- STATE: Processing -->
-      <div class="kn-donate-step" data-step="loading">
+      <!-- STATE: Payments Disabled Notice (No Real Transaction) -->
+      <div class="kn-donate-step" data-step="preview-blocked">
         <div class="kn-state-box">
-          <div class="kn-spinner"></div>
-          <h3>Processing Your Contribution…</h3>
-          <p style="color:var(--kn-muted);font-size:0.9rem;">Connecting securely with payment verification &amp; generating your instant receipt preview.</p>
-        </div>
-      </div>
-
-      <!-- STATE: Instant Success -->
-      <div class="kn-donate-step" data-step="success">
-        <div class="kn-state-box">
-          <div class="kn-state-icon kn-state-icon--success">
-            <i class="fa-solid fa-circle-check"></i>
+          <div class="kn-state-icon kn-state-icon--preview">
+            <i class="fa-solid fa-shield-halved"></i>
           </div>
-          <h3>Thank You for Making a Difference!</h3>
-          <p style="color:var(--kn-muted);font-size:0.92rem;margin-bottom:0;">Your generous support directly empowers children &amp; rural families across India.</p>
+          <h3>Online Payments Are Disabled</h3>
+          <p style="color:var(--kn-muted);font-size:0.92rem;max-width:44ch;margin:0 auto 0.25rem;">
+            This is a frontend design preview. No payment gateway is active, no card or UPI details were collected, and <strong>₹0 has been charged</strong>.
+          </p>
           <div class="kn-receipt-card" data-receipt-box></div>
           <div class="kn-step-actions" style="justify-content:center;flex-wrap:wrap;">
-            <button type="button" class="kn-btn kn-btn--outline kn-btn--sm" data-print-receipt>
-              <i class="fa-solid fa-print"></i> Print Receipt Preview
+            <button type="button" class="kn-btn kn-btn--outline kn-btn--sm" data-retry-pay>
+              <i class="fa-solid fa-arrow-left"></i> Back to Payment UI
             </button>
             <button type="button" class="kn-btn kn-btn--indigo kn-btn--sm" data-reset-donate>
-              <i class="fa-solid fa-heart"></i> Make Another Donation
+              <i class="fa-solid fa-rotate-left"></i> Restart UI Preview
             </button>
           </div>
         </div>
       </div>
 
-      <!-- STATE: Failure / Retry -->
+      <!-- STATE: Failure / Retry UI Preview -->
       <div class="kn-donate-step" data-step="error">
         <div class="kn-state-box">
           <div class="kn-state-icon kn-state-icon--error">
             <i class="fa-solid fa-triangle-exclamation"></i>
           </div>
-          <h3>Payment Could Not Be Completed</h3>
+          <h3>Payment Failed (UI Preview State)</h3>
           <p style="color:var(--kn-muted);font-size:0.92rem;max-width:44ch;margin:0 auto 1.25rem;">
-            No amount has been debited from your account. This can happen due to bank timeout or UPI cancellation. You can safely retry or switch payment methods.
+            Preview of the retry state only. Payments are disabled on this site and ₹0 has been debited from any account.
           </p>
           <div class="kn-step-actions" style="justify-content:center;flex-wrap:wrap;">
             <button type="button" class="kn-btn kn-btn--primary" data-retry-pay>
-              <i class="fa-solid fa-rotate-right"></i> Retry Payment
+              <i class="fa-solid fa-arrow-left"></i> Back to Payment UI
             </button>
             <a href="contactus.html" class="kn-btn kn-btn--ghost">
               <i class="fa-solid fa-phone"></i> Contact Helpline
@@ -548,8 +546,9 @@
       root.querySelectorAll('[data-step-ind]').forEach((ind) => {
         const n = Number(ind.dataset.stepInd);
         ind.classList.remove('is-active', 'is-done');
-        if (targetStep === 'success') {
-          ind.classList.add('is-done');
+        if (targetStep === 'preview-blocked') {
+          if (n < 3) ind.classList.add('is-done');
+          if (n === 3) ind.classList.add('is-active');
         } else if (!Number.isNaN(numeric)) {
           if (n === numeric) ind.classList.add('is-active');
           if (n < numeric) ind.classList.add('is-done');
@@ -702,7 +701,7 @@
           <span>₹${formatINR(state.amount)}${state.freq === 'monthly' ? ' / month' : ''}</span>
         </div>
       `;
-      root.querySelector('[data-pay-btn-label]').textContent = `Complete Secure Donation — ₹${formatINR(state.amount)}`;
+      root.querySelector('[data-pay-btn-label]').textContent = `Payment Disabled (UI Preview) — ₹${formatINR(state.amount)}`;
       syncPayMethodButtons();
       updateStepUI(3);
     });
@@ -721,41 +720,30 @@
       updateStepUI(2);
     });
 
-    function runPaymentSimulation(shouldFail) {
-      updateStepUI('loading');
-      setTimeout(() => {
-        if (shouldFail) {
-          updateStepUI('error');
-        } else {
-          const receiptId = 'KKN-' + new Date().getFullYear() + '-' + Math.floor(100000 + Math.random() * 900000);
-          const today = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
-          root.querySelector('[data-receipt-box]').innerHTML = `
-            <h4><i class="fa-solid fa-file-invoice"></i> Instant Donation Receipt Preview</h4>
-            <div class="kn-summary-row"><span>Receipt No.</span><strong>${receiptId}</strong></div>
-            <div class="kn-summary-row"><span>Date</span><strong>${today}</strong></div>
-            <div class="kn-summary-row"><span>Donor Name</span><strong>${escapeHTML(state.name)}</strong></div>
-            <div class="kn-summary-row"><span>Email</span><strong>${escapeHTML(state.email)}</strong></div>
-            <div class="kn-summary-row"><span>Cause</span><strong>${escapeHTML(state.cause)}</strong></div>
-            <div class="kn-summary-row"><span>Payment Mode</span><strong>${escapeHTML(state.payMethod)}</strong></div>
-            <div class="kn-summary-row"><span>80G Tax Exemption</span><strong>${state.need80g ? `Eligible (${escapeHTML(state.idType)}: ${escapeHTML(state.idNumber)})` : 'Standard Receipt'}</strong></div>
-            <div class="kn-summary-row kn-summary-row--total">
-              <span>Amount Received</span>
-              <span>₹${formatINR(state.amount)}${state.freq === 'monthly' ? ' / mo' : ''}</span>
-            </div>
-          `;
-          updateStepUI('success');
-        }
-      }, 950);
+    function showPaymentDisabledPreview(showErrorState) {
+      if (showErrorState) {
+        updateStepUI('error');
+        showToast('Preview Mode: Showing error UI state only. No payment was attempted.');
+        return;
+      }
+      root.querySelector('[data-receipt-box]').innerHTML = `
+        <h4><i class="fa-solid fa-ban"></i> Non-Transactional Preview Summary</h4>
+        <div class="kn-summary-row"><span>Transaction Status</span><strong style="color:#B45309;">Disabled (UI Preview Only)</strong></div>
+        <div class="kn-summary-row"><span>Selected Cause</span><strong>${escapeHTML(state.cause)}</strong></div>
+        <div class="kn-summary-row"><span>Selected Mode</span><strong>${escapeHTML(state.payMethod)}</strong></div>
+        <div class="kn-summary-row"><span>Previewed Amount</span><strong>₹${formatINR(state.amount)}${state.freq === 'monthly' ? ' / mo' : ''}</strong></div>
+        <div class="kn-summary-row kn-summary-row--total">
+          <span>Amount Charged</span>
+          <span>₹0 (No Payment Processed)</span>
+        </div>
+      `;
+      updateStepUI('preview-blocked');
+      showToast('Payments are disabled in preview mode. ₹0 charged.');
     }
 
-    root.querySelector('[data-pay-submit]').addEventListener('click', () => runPaymentSimulation(false));
-    root.querySelector('[data-simulate-fail]').addEventListener('click', () => runPaymentSimulation(true));
+    root.querySelector('[data-pay-submit]').addEventListener('click', () => showPaymentDisabledPreview(false));
+    root.querySelector('[data-simulate-fail]').addEventListener('click', () => showPaymentDisabledPreview(true));
     root.querySelector('[data-retry-pay]').addEventListener('click', () => updateStepUI(3));
-
-    root.querySelector('[data-print-receipt]').addEventListener('click', () => {
-      showToast('Opening print-ready donation receipt preview…');
-      window.print();
-    });
 
     root.querySelector('[data-reset-donate]').addEventListener('click', () => {
       state.step = 1;
@@ -933,6 +921,78 @@
     });
   });
 
+  /* ---------- Global Payment Lockout Guard (All 52 Pages — Zero Real Transactions) ---------- */
+  const PAYMENT_BLOCK_MSG = 'UI Preview Mode: Online payments are disabled. No real transaction can occur.';
+
+  // Safe stub for legacy inline onsubmit="return validateForm()" attributes
+  window.validateForm = function () {
+    showToast(PAYMENT_BLOCK_MSG);
+    return false;
+  };
+
+  // Safe preview stub for bank_details.html bank selector (never exposes live transfer instructions)
+  window.showBank = function (bankKey) {
+    const names = {
+      HDFC: 'HDFC Bank (Domestic Account)',
+      ICICI: 'ICICI Bank (Domestic Account)',
+      MAHA: 'Bank of Maharashtra (Domestic Account)',
+      FCRA: 'FCRA Account (International Contributions)'
+    };
+    const nameEl = document.getElementById('selectedBankName');
+    const typeEl = document.getElementById('selectedBankType');
+    const accEl = document.getElementById('selectedBankAccount');
+    if (nameEl) nameEl.textContent = names[bankKey] || 'Selected Bank (Preview)';
+    if (typeEl) typeEl.textContent = 'Status: UI Preview Only — Live bank transfers are disabled.';
+    if (accEl) accEl.textContent = 'Account & IFSC details are masked in client preview mode.';
+    showToast('UI Preview Mode: Bank transfer details are hidden and disabled.');
+  };
+
+  // Inject clear non-transactional preview banner on all legacy donation & bank forms
+  document
+    .querySelectorAll('form[data-frontend-only="true"], form#donationForm, .bank-page-wrapper form')
+    .forEach((legacyForm) => {
+      if (legacyForm.previousElementSibling && legacyForm.previousElementSibling.classList.contains('kn-pay-preview-banner')) {
+        return;
+      }
+      const notice = document.createElement('div');
+      notice.className = 'kn-pay-preview-banner';
+      notice.setAttribute('role', 'status');
+      notice.innerHTML =
+        '<i class="fa-solid fa-circle-info" aria-hidden="true"></i>' +
+        '<span><strong>UI Preview Only — Payments Disabled:</strong> This form is shown for design preview only. No payment gateway is connected and no money can be debited.</span>';
+      legacyForm.parentNode.insertBefore(notice, legacyForm);
+    });
+
+  // Capture-phase global submit blocker for every non-inquiry form across the entire site
+  document.addEventListener(
+    'submit',
+    (e) => {
+      const form = e.target;
+      if (!form || form.hasAttribute('data-kn-form')) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      showToast(PAYMENT_BLOCK_MSG);
+    },
+    true
+  );
+
+  // Block any external live payment gateway, UPI deep link, or live kokanngo.org case-donation redirects
+  const BLOCKED_PAY_HREF = /^(upi:|intent:)|((razorpay|easebuzz|payu|instamojo|cashfree|stripe|paytm)\.)|kokanngo\.org\/cases-details/i;
+  document.addEventListener(
+    'click',
+    (e) => {
+      const link = e.target.closest('a[href]');
+      if (!link) return;
+      const href = (link.getAttribute('href') || '').trim();
+      if (BLOCKED_PAY_HREF.test(href)) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        showToast(PAYMENT_BLOCK_MSG);
+      }
+    },
+    true
+  );
+
   /* ---------- Escape Key Closes Modals & Drawer ---------- */
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
@@ -946,14 +1006,7 @@
     }
   });
 
-  /* ---------- Sticky Client-Preview Attribution & Subtle Watermark (All Pages) ---------- */
-  if (!document.querySelector('.kn-preview-watermark')) {
-    const watermark = document.createElement('div');
-    watermark.className = 'kn-preview-watermark';
-    watermark.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(watermark);
-  }
-
+  /* ---------- Sticky Client-Preview Attribution Badge (Bottom-Left Only) ---------- */
   if (!document.querySelector('.kn-preview-badge')) {
     const badge = document.createElement('div');
     badge.className = 'kn-preview-badge';

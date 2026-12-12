@@ -2541,10 +2541,46 @@ body.kn-page a {
 .kn-state-icon { width: 64px; height: 64px; border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 1.75rem; }
 .kn-state-icon--success { background: var(--kn-green-soft); color: var(--kn-green); }
 .kn-state-icon--error { background: var(--kn-red-soft); color: var(--kn-red); }
+.kn-state-icon--preview { background: #FFF4E5; color: #B45309; }
 .kn-receipt-card { text-align: left; background: var(--kn-cream); border: 1.5px dashed var(--kn-indigo-border); border-radius: var(--kn-radius-md); padding: 1.15rem 1.25rem; margin: 1.25rem 0; font-size: 0.85rem; }
 .kn-receipt-card h4 { font-size: 0.92rem; margin-bottom: 0.65rem; color: var(--kn-indigo-deep); }
 .kn-demo-controls { margin-top: 0.85rem; text-align: center; font-size: 0.78rem; color: var(--kn-muted); }
 .kn-demo-link { background: none; border: 0; color: var(--kn-red); text-decoration: underline; font-family: inherit; font-size: 0.78rem; cursor: pointer; font-weight: 700; }
+
+/* Payment-Disabled Preview Banner & Button */
+.kn-pay-preview-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.72rem 0.9rem;
+  margin-bottom: 1.05rem;
+  border-radius: var(--kn-radius-md);
+  background: #FFF8EB;
+  border: 1px solid #F6D59B;
+  color: #7C3F00;
+  font-size: 0.79rem;
+  line-height: 1.45;
+  text-align: left;
+}
+.kn-pay-preview-banner i {
+  color: #D97706;
+  margin-top: 0.14rem;
+  flex-shrink: 0;
+  font-size: 0.92rem;
+}
+.kn-pay-preview-banner strong {
+  color: #653200;
+}
+.kn-btn--preview-lock {
+  background: var(--kn-indigo-deep);
+  color: var(--kn-white) !important;
+  border: 1.5px solid var(--kn-indigo-deep);
+}
+.kn-btn--preview-lock:hover {
+  background: #23197A;
+  border-color: #23197A;
+  color: var(--kn-white) !important;
+}
 
 /* Modal */
 .kn-modal-backdrop { position: fixed; inset: 0; background: rgba(19, 13, 71, 0.65); backdrop-filter: blur(6px); z-index: 1200; display: flex; align-items: center; justify-content: center; padding: 1rem; opacity: 0; visibility: hidden; transition: opacity var(--kn-transition), visibility var(--kn-transition); }
@@ -2703,19 +2739,7 @@ body.kn-page a {
   width: auto;
 }
 
-/* Sticky Preview Attribution Badge & Subtle Watermark (Non-Selectable, Non-Blocking) */
-.kn-preview-watermark {
-  position: fixed;
-  inset: 0;
-  z-index: 1025;
-  pointer-events: none;
-  user-select: none;
-  -webkit-user-select: none;
-  background-repeat: repeat;
-  background-size: 320px 180px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Cg transform='rotate(-22 160 90)'%3E%3Ctext x='160' y='95' text-anchor='middle' font-family='Plus Jakarta Sans, Arial, sans-serif' font-size='14' font-weight='700' letter-spacing='1.2' fill='%23130D47' fill-opacity='0.048' stroke='%23FFFFFF' stroke-opacity='0.045' stroke-width='0.6'%3EDesigned by Vinay Sawant%3C/text%3E%3C/g%3E%3C/svg%3E");
-}
-
+/* Sticky Preview Attribution Badge (Bottom-Left Only) */
 .kn-preview-badge {
   position: fixed;
   left: 18px;
@@ -3174,9 +3198,6 @@ body.kn-modal-open .kn-preview-badge {
     bottom: calc(78px + env(safe-area-inset-bottom));
     padding: 0.36rem 0.72rem;
     font-size: 0.68rem;
-  }
-  .kn-preview-watermark {
-    background-size: 240px 150px;
   }
   .kn-toast { bottom: calc(80px + env(safe-area-inset-bottom)); }
 }
