@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kokan NGO India |Donate to feed the hungry</title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/feed.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <a href="#mainContent" class="kn-skip-link">Skip to main content</a>
+
+  <!-- ======================================================================
+       CLEAN SINGLE-BAR STICKY NAVBAR (ZERO TOPBAR CLUTTER)
+       ====================================================================== -->
+  <header class="kn-header" id="knHeader">
+    <div class="kn-container kn-navbar">
+      <a href="index.html" class="kn-brand" aria-label="Kokan NGO India Home">
+        <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India Logo">
+      </a>
+
+      <nav class="kn-nav" aria-label="Primary Navigation">
+        <div class="kn-nav-item">
+          <a href="index.html" class="kn-nav-link">Home</a>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="aboutus.html" class="kn-nav-link">
+            <span>About</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="aboutus.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-landmark"></i></span>
+              <span class="kn-dropdown-text"><strong>About Kokan NGO India</strong><small>Our mission, reach &amp; 14+ year journey</small></span>
+            </a>
+            <a href="vision_mission.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-compass"></i></span>
+              <span class="kn-dropdown-text"><strong>Vision, Mission &amp; Trustees</strong><small>Leadership &amp; Mission 2030 (3M+ lives)</small></span>
+            </a>
+            <a href="annual-report.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-lines"></i></span>
+              <span class="kn-dropdown-text"><strong>Annual &amp; Impact Reports</strong><small>Transparent audited financials</small></span>
+            </a>
+            <a href="certificates.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-shield-halved"></i></span>
+              <span class="kn-dropdown-text"><strong>Certificates &amp; 80G / FCRA</strong><small>12A, 80G, CSR-1 &amp; NGO Darpan</small></span>
+            </a>
+            <a href="recognition.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-trophy"></i></span>
+              <span class="kn-dropdown-text"><strong>7 National Awards</strong><small>Recognitions &amp; accreditations</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="education.html" class="kn-nav-link">
+            <span>Programs</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="education.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-book-open"></i></span>
+              <span class="kn-dropdown-text"><strong>Education Support</strong><small>School Kits, Scholarships &amp; Let's Recycle</small></span>
+            </a>
+            <a href="saksham.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-children"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Saksham &amp; Orphanages</strong><small>Flagship CCI care, Premalaya &amp; Unicorn CDC</small></span>
+            </a>
+            <a href="medical.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+              <span class="kn-dropdown-text"><strong>Medical Support</strong><small>Emergency surgeries, Sulochana &amp; health</small></span>
+            </a>
+            <a href="village_development_program.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-seedling"></i></span>
+              <span class="kn-dropdown-text"><strong>Village Development</strong><small>Women livelihoods &amp; rural skills</small></span>
+            </a>
+            <a href="wash.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-droplet"></i></span>
+              <span class="kn-dropdown-text"><strong>WaSH Program</strong><small>Clean school water &amp; menstrual hygiene</small></span>
+            </a>
+            <a href="relief.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-hands-holding-circle"></i></span>
+              <span class="kn-dropdown-text"><strong>Relief &amp; Humanitarian</strong><small>Flood relief, Feed One Feed All &amp; Justice</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="school_kit.html" class="kn-nav-link">
+            <span>Campaigns</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="school_kit.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-backpack"></i></span>
+              <span class="kn-dropdown-text"><strong>School Kit Campaign</strong><small>₹635 equips 1 rural child for school</small></span>
+            </a>
+            <a href="feed.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-bowl-food"></i></span>
+              <span class="kn-dropdown-text"><strong>Feed One Feed All</strong><small>Hot nutritious meals for the hungry</small></span>
+            </a>
+            <a href="padyatra.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-venus"></i></span>
+              <span class="kn-dropdown-text"><strong>PADyatra</strong><small>Menstrual dignity &amp; hygiene workshops</small></span>
+            </a>
+            <a href="sulochana.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-eye"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Sulochana</strong><small>Rural cataract surgery &amp; eye care</small></span>
+            </a>
+            <a href="emergency-cases.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-kit-medical"></i></span>
+              <span class="kn-dropdown-text"><strong>Emergency Medical Aid</strong><small>Urgent life-saving pediatric cases</small></span>
+            </a>
+            <a href="blanket.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-snowflake"></i></span>
+              <span class="kn-dropdown-text"><strong>Winter Blanket Drive</strong><small>Warmth for homeless families</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="csr.html" class="kn-nav-link">
+            <span>Get Involved</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="csr.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-handshake"></i></span>
+              <span class="kn-dropdown-text"><strong>CSR &amp; Corporate Partners</strong><small>High-SROI grassroots CSR execution</small></span>
+            </a>
+            <a href="contactus.html#volunteer">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-people-carry-box"></i></span>
+              <span class="kn-dropdown-text"><strong>Become a Volunteer</strong><small>Internships &amp; on-ground drives</small></span>
+            </a>
+            <a href="great_place_to_work.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <span class="kn-dropdown-text"><strong>Careers (For Job)</strong><small>Join our mission-driven field team</small></span>
+            </a>
+            <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-invoice"></i></span>
+              <span class="kn-dropdown-text"><strong>For 10BD / 80G Certificate</strong><small>Request your tax exemption form</small></span>
+            </a>
+            <a href="bank_details.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-building-columns"></i></span>
+              <span class="kn-dropdown-text"><strong>Bank Transfer &amp; FCRA</strong><small>Direct NEFT / RTGS &amp; global gifts</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="contactus.html" class="kn-nav-link">Contact</a>
+        </div>
+      </nav>
+
+      <div class="kn-nav-actions">
+        <label class="kn-nav-lang" aria-label="Select Language">
+          <i class="fa-solid fa-globe"></i>
+          <select id="knLangSelect" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+            <option value="gu">GU</option>
+            <option value="kn">KN</option>
+            <option value="ta">TA</option>
+          </select>
+        </label>
+        <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--sm">
+          <i class="fa-solid fa-heart"></i>
+          <span>Donate Now</span>
+        </a>
+        <button type="button" class="kn-menu-btn" id="knMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="knDrawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="kn-drawer-backdrop" id="knDrawerBackdrop"></div>
+  <aside class="kn-drawer" id="knDrawer" aria-label="Mobile Navigation">
+    <div class="kn-drawer-head">
+      <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India">
+      <button type="button" class="kn-drawer-close" id="knDrawerClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="kn-drawer-body">
+      <a href="index.html" class="kn-drawer-link">Home</a>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>About &amp; Impact</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="aboutus.html">About Kokan NGO India</a>
+          <a href="vision_mission.html">Vision &amp; Mission</a>
+          <a href="board_trustee.html">Board of Trustees</a>
+          <a href="annual-report.html">Annual Reports</a>
+          <a href="certificates.html">Certificates (80G / 12A / FCRA)</a>
+          <a href="recognition.html">7 National Awards</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Programs</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="education.html">Education Support Program</a>
+          <a href="saksham.html">Project Saksham (Orphanage Support)</a>
+          <a href="medical.html">Medical Support Program</a>
+          <a href="village_development_program.html">Village Development Program</a>
+          <a href="wash.html">WaSH Program</a>
+          <a href="relief.html">Relief &amp; Humanitarian Program</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Campaigns</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="school_kit.html">School Kit Campaign</a>
+          <a href="feed.html">Feed One Feed All</a>
+          <a href="padyatra.html">PADyatra (Menstrual Hygiene)</a>
+          <a href="sulochana.html">Project Sulochana (Vision Care)</a>
+          <a href="emergency-cases.html">Emergency Medical Aid</a>
+          <a href="blanket.html">Blanket Drive</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Get Involved</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="csr.html">CSR &amp; Corporate Partnership</a>
+          <a href="contactus.html#volunteer">Become a Volunteer</a>
+          <a href="donate_in_kind.html">Donate In Kind</a>
+          <a href="bank_details.html">Bank Details &amp; FCRA</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">Request 10BD / 80G</a>
+        </div>
+      </div>
+
+      <a href="contactus.html" class="kn-drawer-link">Contact Us</a>
+    </div>
+
+    <div class="kn-drawer-foot">
+      <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--block">
+        <i class="fa-solid fa-heart"></i> Donate Now (₹300/mo min)
+      </a>
+      <div class="kn-drawer-contact">
+        <a href="tel:+9102249737396"><i class="fa-solid fa-phone"></i> +91-022 4973 7396</a>
+        <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="subpage-content">
+
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+                <!-- Preloader -->
+     <!--    <div class="preloader">
+            <div class="preloader__image"></div>
+        </div> -->
+        <!-- /.preloader -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div id="page" class="site page-wrapper">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+<!--  -->
+
+
+
+
+	       
+
+ 
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+
+<link href="https://cdn.rawgit.com/mdehoog/Semantic-UI/6e6d051d47b598ebab05857545f242caf2b4b48c/dist/semantic.min.css"
+  rel="stylesheet">
+<!-- Swiper & Fancybox for gallery -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css">
+<!-- Montserrat -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Font Awesome 6 (free) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<!-- ===== BANNER ===== -->
+
+<img src="assets/images/subpages/6d521feb_fofa-web-banner.png" alt="Feed One Feed All" title="Feed One Feed All"
+  width="100%">
+<div class="fofa-banner">
+  <div class="elementor-container" style="max-width:1180px; margin:0 auto; padding:0 15px;">
+    <div class="heading-title">
+      In the 2023 Global Hunger Index, India ranks 111<sup>th</sup> out of the 125 countries.
+    </div>
+  </div>
+</div>
+
+<!-- ===== DESCRIPTION ===== -->
+<section class="feat_desc">
+  <p class="new">
+    In a heartwarming initiative to combat hunger and bolster community well-being, this 21 October 2023 Kokan NGO India
+    introduces the "Feed One Feed All project." With a mere one rupee, we stand united to provide nourishing meals to
+    underprivileged individuals in cities, transcending financial barriers to ensure access to essential sustenance.
+  </p>
+</section>
+<!-- ===== DONATION CARDS ===== -->
+<div class="wrapper">
+  <div class="table basic">
+    <div class="price-section">
+      <div class="price-area">
+        <div class="inner-area"><span class="text">&#8377;</span><span class="price">16000</span></div>
+      </div>
+    </div>
+    <p class="h-tag">400 Nutritious Meal</p>
+    <div class="elementor-button-wrapperr" onclick="openDonationModal(16000)">
+      <span class="elementor-button-text">Donate Now</span>
+    </div>
+  </div>
+  <div class="table Premium">
+    <div class="price-section">
+      <div class="price-area">
+        <div class="inner-area"><span class="text">&#8377;</span><span class="price">14000</span></div>
+      </div>
+    </div>
+    <p class="h-tag">350 Nutritious Meal</p>
+    <div class="elementor-button-wrapperr" onclick="openDonationModal(14000)">
+      <span class="elementor-button-text">Donate Now</span>
+    </div>
+  </div>
+  <div class="table Ultimate">
+    <div class="price-section">
+      <div class="price-area">
+        <div class="inner-area"><span class="text">&#8377;</span><span class="price">10000</span></div>
+      </div>
+    </div>
+    <p class="h-tag">250 Nutritious Meal</p>
+    <div class="elementor-button-wrapperr" onclick="openDonationModal(10000)">
+      <span class="elementor-button-text">Donate Now</span>
+    </div>
+  </div>
+  <div class="table Ulti">
+    <div class="price-section">
+      <div class="price-area">
+        <div class="inner-area"><span class="text">&#8377;</span><span class="price">6000</span></div>
+      </div>
+    </div>
+    <p class="h-tag">150 Nutritious Meal</p>
+    <div class="elementor-button-wrapperr" onclick="openDonationModal(6000)">
+      <span class="elementor-button-text">Donate Now</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== EXTRA DESCRIPTION ===== -->
+<section class="feat_desc" style="padding-top:0;">
+  <p class="new">
+    The Feed One Feed All project in Pune, by Kokan NGO India, aims to create positive change by providing meals to the
+    needy. The project helps them improve their health, education, and livelihoods, creating a cycle of progress. By
+    joining the project, you can transform lives and futures. The project feeds and inspires thousands of people,
+    helping them overcome malnutrition and poverty. Thank you for your support.
+  </p>
+  <p class="new">
+    The Feed One Feed All project by Kokan NGO India provides free meals to the needy, improving their health and
+    well-being. The project also empowers them to pursue education and livelihoods, creating a cycle of progress. You
+    can join the project and transform lives with your support. The project has already benefited more than 37,463
+    people till date and aims to tackle malnutrition and hunger in India. Let's nourish hope and shape a better world,
+    one person at a time.
+  </p>
+</section>
+<!-- ===== IMAGE GALLERY (SLIDER) ===== -->
+<div class="carousel-gallery">
+  <div class="swiper-container" id="gallerySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/4fb5adaf_10.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/4fb5adaf_10.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/d1ca6220_1.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/d1ca6220_1.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/f40470c4_2.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/f40470c4_2.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/8a295d64_3.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/8a295d64_3.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/ff207e56_4.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/ff207e56_4.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/b9733b65_6.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/b9733b65_6.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/40b15865_7.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/40b15865_7.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+      <div class="swiper-slide">
+        <a href="assets/images/subpages/de91f98b_8.png" data-fancybox="gallery">
+          <div class="image" style="background-image: url('assets/images/subpages/de91f98b_8.png');">
+            <div class="overlay"><em class="fas fa-search-plus"></em></div>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+</div>
+<!-- ===== MODAL with full donation form ===== -->
+<div class="modal fade" id="donationModal" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h4 class="modal-title"><i class="fa-solid fa-hand-holding-heart"
+            style="color:var(--primary);margin-right:10px;"></i>Make a Donation</h4>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <!-- the full form as requested -->
+        <form action="#" method="get" data-frontend-only="true" id="donationForm">
+          <input type="hidden" name="donation_type" id="donation_type" value="monthly">
+          <input type="hidden" id="getref" name="ref_key" value="">
+          <input type="hidden" name="emergencyCase" value="">
+          <input type="hidden" name="country" value="India">
+
+          <div class="give-tabs">
+            <button type="button" class="give-tab active" id="monthlyBtn" onclick="setDonationType('monthly')">
+              <i class="fa-regular fa-calendar-days"></i>
+              <span><strong>Give Monthly</strong></span>
+            </button>
+            <button type="button" class="give-tab" id="onceBtn" onclick="setDonationType('one_time')">
+              <i class="fa-regular fa-heart"></i>
+              <span><strong>Give Once</strong></span>
+            </button>
+          </div>
+
+          <div class="enach-note" id="enachNote">
+            Monthly donation will be processed through Easebuzz eNACH Mandate / UPI AutoPay.
+          </div>
+
+          <div class="field-label">
+            <i class="fa-solid fa-indian-rupee-sign"></i>Select Donation Amount <span class="req">*</span>
+          </div>
+
+          <div class="amount-grid" id="amountGrid">
+            <button type="button" class="amount-btn active" data-amount="1200"
+              onclick="selectAmount(1200,this)">&#8377;1200</button>
+            <button type="button" class="amount-btn" data-amount="1000" onclick="selectAmount(1000,this)">&#8377;1000</button>
+            <button type="button" class="amount-btn" data-amount="800" onclick="selectAmount(800,this)">&#8377;800</button>
+            <button type="button" class="amount-btn" data-amount="500" onclick="selectAmount(500,this)">&#8377;500</button>
+          </div>
+
+          <input type="hidden" name="donation_amount" id="amount" value="1200">
+
+          <div class="custom-amount">
+            <span>&#8377;</span>
+            <input type="text" id="custom_amount" name="custom_amount" value="" placeholder="Enter custom amount"
+              oninput="customAmountChange()" inputmode="numeric" onpaste="return false;">
+          </div>
+
+          <div class="paymentalert" id="paymentalert"></div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label><i class="fa-solid fa-user"></i>Full Name <span class="req">*</span></label>
+              <input type="text" class="form-control" name="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label><i class="fa-solid fa-envelope"></i>Email Address <span class="req">*</span></label>
+              <input type="email" class="form-control" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+              <label><i class="fa-solid fa-phone"></i>Phone Number <span class="req">*</span></label>
+              <input type="text" class="form-control" name="phone" maxlength="10" minlength="10"
+                placeholder="10-digit mobile number" required onkeypress="numericFilter(this)" onpaste="return false;">
+            </div>
+            <div class="form-group">
+              <label><i class="fa-solid fa-id-card"></i>ID Proof Number <span class="req">*</span></label>
+              <div class="id-proof-row">
+                <select class="form-control" name="id_proof_type" id="id_proof_type" required
+                  onchange="changeIdProofType()">
+                  <option value="pan">PAN</option>
+                  <option value="aadhaar">Aadhaar</option>
+                  <option value="licence">Driving Licence</option>
+                </select>
+                <input type="text" class="form-control" name="pan_no" id="pan_no" placeholder="Enter PAN Number"
+                  maxlength="10" required oninput="validateIdProof()" onpaste="return false;">
+              </div>
+              <div class="id-proof-error" id="idProofError" style="display: none;"></div>
+            </div>
+          </div>
+
+          <div id="taxFields">
+            <div class="form-group" style="margin-top:16px;">
+              <label><i class="fa-solid fa-location-dot"></i>Address <span class="req">*</span></label>
+              <input type="text" class="form-control" name="address" placeholder="Enter address" required>
+            </div>
+          </div>
+
+          <div class="benefit-row desktop-benefits">
+            <div class="benefit-item"><i class="fa-solid fa-shield-halved"></i>
+              <div><strong>80G Tax Benefit</strong></div>
+            </div>
+            <div class="benefit-item"><i class="fa-solid fa-lock"></i>
+              <div><strong>Secure &amp; Safe</strong></div>
+            </div>
+            <div class="benefit-item"><i class="fa-solid fa-hands-holding-child"></i>
+              <div><strong>100% Impact</strong></div>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn monthly" id="donation"><i class="fa-solid fa-heart"></i> Donate
+            Monthly &#8377;1200</button>
+
+          <div class="benefit-row mobile-benefits">
+            <div class="benefit-item"><i class="fa-solid fa-shield-halved"></i>
+              <div><strong>80G Tax Benefit</strong></div>
+            </div>
+            <div class="benefit-item"><i class="fa-solid fa-lock"></i>
+              <div><strong>Secure &amp; Safe</strong></div>
+            </div>
+            <div class="benefit-item"><i class="fa-solid fa-hands-holding-child"></i>
+              <div><strong>100% Impact</strong></div>
+            </div>
+          </div>
+
+          <div class="secure-text"><i class="fa-solid fa-lock"></i> Your donation is safe and secure</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ===== SCRIPTS ===== -->
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+      <!-- #page -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   Unlimited Elements Scripts  --> 
+
+
+          
+
+
+
+
+
+
+   
+
+  </main>
+
+<!-- Footer -->
+  <footer class="kn-footer">
+    <div class="kn-container">
+      <div class="kn-footer-grid">
+        <div class="kn-footer-col">
+          <h3>Organization</h3>
+          <ul>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="annual-report.html">Annual Reports</a></li>
+            <li><a href="compliance.html">Compliance &amp; 80G</a></li>
+            <li><a href="bank_details.html">Bank Details &amp; FCRA</a></li>
+            <li><a href="great_place_to_work.html">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Campaigns</h3>
+          <ul>
+            <li><a href="school_kit.html">School Kit Campaign</a></li>
+            <li><a href="saksham.html">Project Saksham</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="sulochana.html">Project Sulochana</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund_cancellation.html">Refund Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-contact">
+          <strong>Kokan NGO India</strong>
+          <span>Helpline: <a href="tel:+9102249737396">+91-022 4973 7396</a> · <a href="https://wa.me/917709585110" target="_blank" rel="noopener">+91-77095 85110</a></span>
+          <span>Email: <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a></span>
+          <span>Volunteers: <a href="mailto:volunteers@kokanngo.org">volunteers@kokanngo.org</a></span>
+          <a href="contactus.html#offices" class="kn-footer-cities">
+            <i class="fa-solid fa-location-dot"></i> Mumbai · Pune · Sindhudurg · Delhi NCR <i class="fa-solid fa-arrow-right" style="font-size:0.7rem;"></i>
+          </a>
+          <div class="kn-socials">
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="kn-footer-caution">
+        <strong>Caution Notice:</strong> Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels.
+      </div>
+
+      <div class="kn-footer-bottom">
+        <div class="kn-footer-bottom-brand">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO India">
+          <span>© 2026 Kokan NGO India. All Rights Reserved.</span>
+        </div>
+        <div style="display:flex;gap:1.15rem;flex-wrap:wrap;align-items:center;">
+          <a href="certificates.html" style="color:var(--kn-yellow);font-weight:700;">80G / 12AB / FCRA / CSR-1</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" style="color:var(--kn-on-dark);">10BD / 80G Form</a>
+          <a href="donation.html" style="color:var(--kn-yellow);font-weight:700;">Donate Now →</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/917709585110" target="_blank" rel="noopener" class="kn-whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <button type="button" class="kn-back-top" id="knBackTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

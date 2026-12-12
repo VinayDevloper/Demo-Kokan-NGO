@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/flood_relief.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <a href="#mainContent" class="kn-skip-link">Skip to main content</a>
+
+  <!-- ======================================================================
+       CLEAN SINGLE-BAR STICKY NAVBAR (ZERO TOPBAR CLUTTER)
+       ====================================================================== -->
+  <header class="kn-header" id="knHeader">
+    <div class="kn-container kn-navbar">
+      <a href="index.html" class="kn-brand" aria-label="Kokan NGO India Home">
+        <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India Logo">
+      </a>
+
+      <nav class="kn-nav" aria-label="Primary Navigation">
+        <div class="kn-nav-item">
+          <a href="index.html" class="kn-nav-link">Home</a>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="aboutus.html" class="kn-nav-link">
+            <span>About</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="aboutus.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-landmark"></i></span>
+              <span class="kn-dropdown-text"><strong>About Kokan NGO India</strong><small>Our mission, reach &amp; 14+ year journey</small></span>
+            </a>
+            <a href="vision_mission.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-compass"></i></span>
+              <span class="kn-dropdown-text"><strong>Vision, Mission &amp; Trustees</strong><small>Leadership &amp; Mission 2030 (3M+ lives)</small></span>
+            </a>
+            <a href="annual-report.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-lines"></i></span>
+              <span class="kn-dropdown-text"><strong>Annual &amp; Impact Reports</strong><small>Transparent audited financials</small></span>
+            </a>
+            <a href="certificates.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-shield-halved"></i></span>
+              <span class="kn-dropdown-text"><strong>Certificates &amp; 80G / FCRA</strong><small>12A, 80G, CSR-1 &amp; NGO Darpan</small></span>
+            </a>
+            <a href="recognition.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-trophy"></i></span>
+              <span class="kn-dropdown-text"><strong>7 National Awards</strong><small>Recognitions &amp; accreditations</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="education.html" class="kn-nav-link">
+            <span>Programs</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="education.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-book-open"></i></span>
+              <span class="kn-dropdown-text"><strong>Education Support</strong><small>School Kits, Scholarships &amp; Let's Recycle</small></span>
+            </a>
+            <a href="saksham.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-children"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Saksham &amp; Orphanages</strong><small>Flagship CCI care, Premalaya &amp; Unicorn CDC</small></span>
+            </a>
+            <a href="medical.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+              <span class="kn-dropdown-text"><strong>Medical Support</strong><small>Emergency surgeries, Sulochana &amp; health</small></span>
+            </a>
+            <a href="village_development_program.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-seedling"></i></span>
+              <span class="kn-dropdown-text"><strong>Village Development</strong><small>Women livelihoods &amp; rural skills</small></span>
+            </a>
+            <a href="wash.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-droplet"></i></span>
+              <span class="kn-dropdown-text"><strong>WaSH Program</strong><small>Clean school water &amp; menstrual hygiene</small></span>
+            </a>
+            <a href="relief.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-hands-holding-circle"></i></span>
+              <span class="kn-dropdown-text"><strong>Relief &amp; Humanitarian</strong><small>Flood relief, Feed One Feed All &amp; Justice</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="school_kit.html" class="kn-nav-link">
+            <span>Campaigns</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="school_kit.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-backpack"></i></span>
+              <span class="kn-dropdown-text"><strong>School Kit Campaign</strong><small>₹635 equips 1 rural child for school</small></span>
+            </a>
+            <a href="feed.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-bowl-food"></i></span>
+              <span class="kn-dropdown-text"><strong>Feed One Feed All</strong><small>Hot nutritious meals for the hungry</small></span>
+            </a>
+            <a href="padyatra.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-venus"></i></span>
+              <span class="kn-dropdown-text"><strong>PADyatra</strong><small>Menstrual dignity &amp; hygiene workshops</small></span>
+            </a>
+            <a href="sulochana.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-eye"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Sulochana</strong><small>Rural cataract surgery &amp; eye care</small></span>
+            </a>
+            <a href="emergency-cases.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-kit-medical"></i></span>
+              <span class="kn-dropdown-text"><strong>Emergency Medical Aid</strong><small>Urgent life-saving pediatric cases</small></span>
+            </a>
+            <a href="blanket.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-snowflake"></i></span>
+              <span class="kn-dropdown-text"><strong>Winter Blanket Drive</strong><small>Warmth for homeless families</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="csr.html" class="kn-nav-link">
+            <span>Get Involved</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="csr.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-handshake"></i></span>
+              <span class="kn-dropdown-text"><strong>CSR &amp; Corporate Partners</strong><small>High-SROI grassroots CSR execution</small></span>
+            </a>
+            <a href="contactus.html#volunteer">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-people-carry-box"></i></span>
+              <span class="kn-dropdown-text"><strong>Become a Volunteer</strong><small>Internships &amp; on-ground drives</small></span>
+            </a>
+            <a href="great_place_to_work.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <span class="kn-dropdown-text"><strong>Careers (For Job)</strong><small>Join our mission-driven field team</small></span>
+            </a>
+            <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-invoice"></i></span>
+              <span class="kn-dropdown-text"><strong>For 10BD / 80G Certificate</strong><small>Request your tax exemption form</small></span>
+            </a>
+            <a href="bank_details.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-building-columns"></i></span>
+              <span class="kn-dropdown-text"><strong>Bank Transfer &amp; FCRA</strong><small>Direct NEFT / RTGS &amp; global gifts</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="contactus.html" class="kn-nav-link">Contact</a>
+        </div>
+      </nav>
+
+      <div class="kn-nav-actions">
+        <label class="kn-nav-lang" aria-label="Select Language">
+          <i class="fa-solid fa-globe"></i>
+          <select id="knLangSelect" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+            <option value="gu">GU</option>
+            <option value="kn">KN</option>
+            <option value="ta">TA</option>
+          </select>
+        </label>
+        <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--sm">
+          <i class="fa-solid fa-heart"></i>
+          <span>Donate Now</span>
+        </a>
+        <button type="button" class="kn-menu-btn" id="knMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="knDrawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="kn-drawer-backdrop" id="knDrawerBackdrop"></div>
+  <aside class="kn-drawer" id="knDrawer" aria-label="Mobile Navigation">
+    <div class="kn-drawer-head">
+      <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India">
+      <button type="button" class="kn-drawer-close" id="knDrawerClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="kn-drawer-body">
+      <a href="index.html" class="kn-drawer-link">Home</a>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>About &amp; Impact</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="aboutus.html">About Kokan NGO India</a>
+          <a href="vision_mission.html">Vision &amp; Mission</a>
+          <a href="board_trustee.html">Board of Trustees</a>
+          <a href="annual-report.html">Annual Reports</a>
+          <a href="certificates.html">Certificates (80G / 12A / FCRA)</a>
+          <a href="recognition.html">7 National Awards</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Programs</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="education.html">Education Support Program</a>
+          <a href="saksham.html">Project Saksham (Orphanage Support)</a>
+          <a href="medical.html">Medical Support Program</a>
+          <a href="village_development_program.html">Village Development Program</a>
+          <a href="wash.html">WaSH Program</a>
+          <a href="relief.html">Relief &amp; Humanitarian Program</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Campaigns</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="school_kit.html">School Kit Campaign</a>
+          <a href="feed.html">Feed One Feed All</a>
+          <a href="padyatra.html">PADyatra (Menstrual Hygiene)</a>
+          <a href="sulochana.html">Project Sulochana (Vision Care)</a>
+          <a href="emergency-cases.html">Emergency Medical Aid</a>
+          <a href="blanket.html">Blanket Drive</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Get Involved</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="csr.html">CSR &amp; Corporate Partnership</a>
+          <a href="contactus.html#volunteer">Become a Volunteer</a>
+          <a href="donate_in_kind.html">Donate In Kind</a>
+          <a href="bank_details.html">Bank Details &amp; FCRA</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">Request 10BD / 80G</a>
+        </div>
+      </div>
+
+      <a href="contactus.html" class="kn-drawer-link">Contact Us</a>
+    </div>
+
+    <div class="kn-drawer-foot">
+      <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--block">
+        <i class="fa-solid fa-heart"></i> Donate Now (₹300/mo min)
+      </a>
+      <div class="kn-drawer-contact">
+        <a href="tel:+9102249737396"><i class="fa-solid fa-phone"></i> +91-022 4973 7396</a>
+        <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="subpage-content">
+
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+                <!-- Preloader -->
+     <!--    <div class="preloader">
+            <div class="preloader__image"></div>
+        </div> -->
+        <!-- /.preloader -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div id="page" class="site page-wrapper">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+<!--  -->
+
+
+
+
+	       
+
+ 
+
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" />
+
+<link href="https://cdn.rawgit.com/mdehoog/Semantic-UI/6e6d051d47b598ebab05857545f242caf2b4b48c/dist/semantic.min.css" rel="stylesheet" type="text/css" />
+
+
+<img src="assets/images/subpages/aaf0be12_keral-floods-header.png" alt="Feed One Feed All" title="Feed One Feed All" width="100%">
+<div data-elementor-type="wp-page" data-elementor-id="6670" class="elementor elementor-6670">
+ 
+
+<div class="box text-center">
+        <div class="box-item">
+            <i class="ti-vector"></i>
+            <h6 class="box-title">Urgent Relief Needed Supporting Wayanad's Landslide Victims Amidst Ongoing Challenges</h6>
+        </div>
+       
+       
+    </div>
+</div>
+<section class="elementor-section elementor-top-section elementor-element elementor-element-f97aa37 elementor-section-full_width elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="f97aa37" data-element_type="section" data-settings="{" background_background="" :="" classic="">
+  <div class="elementor-background-overlay">
+    <br>
+  </div>
+  <div class="elementor-container elementor-column-gap-default">
+    <div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ffb4298" data-id="ffb4298" data-element_type="column" data-settings="{" background_background="" :="" classic="">
+      <div class="elementor-widget-wrap elementor-element-populated">
+        <section class="elementor-section elementor-inner-section elementor-element elementor-element-878d246 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="878d246" data-element_type="section">
+          <div class="elementor-container elementor-column-gap-default">
+            <div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-0badb2a" data-id="0badb2a" data-element_type="column">
+              <div class="elementor-widget-wrap elementor-element-populated">
+                <div class="elementor-element elementor-element-6d46acc  elementor-widget elementor-widget-image" data-id="6d46acc" data-element_type="widget" data-settings="{" _animation="" :="" fadeinleft="" data-widget_type="image.default">
+                  <div class="elementor-widget-container">
+                    
+                    <img width="1440" height="960" src="assets/images/subpages/5f6f837c_about-us.png" class="attachment-1536x1536 size-1536x1536" alt="About Us" title="About Us" loading="lazy" srcset="assets/images/subpages/5f6f837c_about-us.png" sizes="(max-width: 1440px) 100vw, 1440px">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-ac197a4" data-id="ac197a4" data-element_type="column" data-settings="{" animation="" :="" fadeinright="" style="margin-top:-3%">
+              <div class="elementor-widget-wrap elementor-element-populated">
+                <div class="elementor-element elementor-element-15dec0b elementor-widget elementor-widget-text-editor" data-id="15dec0b" data-element_type="widget" data-widget_type="text-editor.default">
+                  <div class="elementor-widget-container">
+                    <p class="parass" style="margin-top: 48px;"> In late July 2024, Uttarakhand experienced devastating floods and landslides due to relentless rainfall, resulting in over 50 deaths and 11 missing persons. The disaster also led to the suspension of the Kedarnath Yatra, stranding many pilgrims in perilous conditions. Key affected districts include Chamoli, Dehradun, Haridwar, and Tehri, with numerous families displaced and infrastructure severely damaged. <br> Similarly, Wayanad in Kerala was hit by catastrophic landslides, with over 200 casualties and several individuals still missing. The heavy rains leading up to the disaster surpassed earlier predictions, notably with Chooralmala receiving 578mm of rainfall within 48 hours. Rescue operations have been launched in both states to mitigate the impact on local communities.
+                      <br>
+                    </p>
+                  </div>
+                </div>
+                <div class="elementor-element elementor-element-f00ee79 elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="f00ee79" data-element_type="widget" data-widget_type="button.default" style="margin-top: 22px;">
+                  <!-- <div class="elementor-widget-container"><div class="elementor-button-wrapper"><a href="orphanage_readmore" class="elementor-button-link elementor-button elementor-size-sm" role="button"><span class="elementor-button-content-wrapper"><span class="elementor-button-text">Read More</span></span></a></div></div> -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="floods elementor-section elementor-top-section elementor-element elementor-element-9454295 elementor-section-full_width elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="9454295" data-element_type="section" data-settings="{" background_background="" :="" classic="">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-32a31df" data-id="32a31df" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+<section class="elementor-section elementor-inner-section elementor-element elementor-element-bc02483 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="bc02483" data-element_type="section">
+<div class="elementor-container elementor-column-gap-default">
+<div class="mobile">
+<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-08f7890" data-id="08f7890" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-9f720e5  elementor-widget elementor-widget-image" data-id="9f720e5" data-element_type="widget" data-settings="{" _animation="" :="" fadeinright="" data-widget_type="image.default">
+<div class="elementor-widget-container">
+<img width="640" height="572" src="assets/images/subpages/6875c379_about-us-2.png" class="attachment-2048x2048 size-2048x2048" alt="Floods" title="Floods" loading="lazy" srcset="assets/images/subpages/6875c379_about-us-2.png" sizes="(max-width: 1020px) 100vw, 1020px">															</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-a95e2c7" data-id="a95e2c7" data-element_type="column">
+<div class="flood elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-4e384cf  elementor-widget elementor-widget-heading" data-id="4e384cf" data-element_type="widget" data-settings="{" _animation="" :="" fadeindown="" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="elementor-heading-title elementor-size-default ">Aftermath of the Landslides and Floods</h2>
+</div>
+</div>
+<div class="elementor-element elementor-element-58050d3 elementor-widget elementor-widget-text-editor" data-id="58050d3" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p class="parass">The aftermath underscores the critical need for improved disaster preparedness in both regions. In Uttarakhand, floods displaced thousands, destroying homes and infrastructure, necessitating airlifts and rescue missions for over 1,500 individuals. In Kerala, the GOK has established 118 relief camps across the state, sheltering 5,531 people, including 3,069 in Wayanad alone. The extensive infrastructural damages have strained local resources, accentuating the challenges posed by climate change and unregulated development practices. Environmental proponents emphasize that unchecked deforestation, construction, and developments in ecologically sensitive areas have significantly heightened the regions' susceptibility to such extreme weather events. </p>
+</div>
+</div>
+<div class="elementor-element elementor-element-a7ad6ce elementor-align-left elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="a7ad6ce" data-element_type="widget" data-widget_type="button.default">
+
+</div>
+</div>
+</div>
+<div class="desktop">
+<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-08f7890" data-id="08f7890" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-9f720e5  elementor-widget elementor-widget-image" data-id="9f720e5" data-element_type="widget" data-settings="{" _animation="" :="" fadeinright="" data-widget_type="image.default">
+<div class="elementor-widget-container">
+<img width="640" height="572" src="assets/images/subpages/6875c379_about-us-2.png" class="attachment-2048x2048 size-2048x2048" alt="Floods" title="Floods" loading="lazy" srcset="assets/images/subpages/6875c379_about-us-2.png" sizes="(max-width: 1020px) 100vw, 1020px">															</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</section>
+<section class="elementor-section elementor-top-section elementor-element elementor-element-f97aa37 elementor-section-full_width elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="f97aa37" data-element_type="section" data-settings="{" background_background="" :="" classic="">
+  <div class="elementor-background-overlay">
+    <br>
+  </div>
+  <div class="elementor-container elementor-column-gap-default">
+    <div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ffb4298" data-id="ffb4298" data-element_type="column" data-settings="{" background_background="" :="" classic="">
+      <div class="elementor-widget-wrap elementor-element-populated">
+        <section class="elementor-section elementor-inner-section elementor-element elementor-element-878d246 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="878d246" data-element_type="section">
+          <div class="elementor-container elementor-column-gap-default">
+            <div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-0badb2a" data-id="0badb2a" data-element_type="column">
+              <div class="elementor-widget-wrap elementor-element-populated">
+                <div class="elementor-element elementor-element-6d46acc  elementor-widget elementor-widget-image" data-id="6d46acc" data-element_type="widget" data-settings="{" _animation="" :="" fadeinleft="" data-widget_type="image.default">
+                  <div class="elementor-widget-container">
+                    
+                    <img width="1440" height="960" src="assets/images/subpages/61623770_about-us-1.png" class="attachment-1536x1536 size-1536x1536" alt="About Us" title="About Us" loading="lazy" srcset="assets/images/subpages/61623770_about-us-1.png" sizes="(max-width: 1440px) 100vw, 1440px">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-a95e2c7" data-id="a95e2c7" data-element_type="column">
+<div class="flood elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-4e384cf  elementor-widget elementor-widget-heading" data-id="4e384cf" data-element_type="widget" data-settings="{" _animation="" :="" fadeindown="" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="elementor-heading-title elementor-size-default ">How Kokan Kala Va Shikshan Vikas Sanstha is Helping
+</h2>
+</div>
+</div>
+<div class="elementor-element elementor-element-58050d3 elementor-widget elementor-widget-text-editor" data-id="58050d3" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p class="parass">Kokan Kala Va Shikshan Vikas Sanstha is at the forefront of providing relief to those affected in both Kerala and Uttarakhand. By mobilizing resources, Kokan NGO India is delivering essential aid such as food, medical supplies, and emergency shelter kits to displaced families. Their efforts are vital in assisting the impacted communities to rebuild their lives and restore hope amidst these challenging times. Your contributions are crucial in supporting these immediate relief operations and helping communities recover from the devastation caused by the floods and landslides.  
+</p>
+</div>
+</div>
+<div class="elementor-element elementor-element-a7ad6ce elementor-align-left elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="a7ad6ce" data-element_type="widget" data-widget_type="button.default">
+
+</div>
+</div>
+</div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ff4a5cb" data-id="ff4a5cb" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+<section class="elementor-section elementor-inner-section elementor-element elementor-element-ab42cc5 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="ab42cc5" data-element_type="section">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-6a5662d" data-id="6a5662d" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-e971466 elementor-widget elementor-widget-heading" data-id="e971466" data-element_type="widget" data-settings="{" _animation="" :="" fadeindown="" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="donation-plan elementor-heading-title elementor-size-default" style="margin-bottom: -34px;"> Donation Plan</h2>
+</div>
+</div>
+<div class="elementor-element elementor-element-4140915 elementor-widget elementor-widget-html" data-id="4140915" data-element_type="widget" data-widget_type="html.default">
+<div class="elementor-widget-container">
+
+</div>
+</div>
+
+<br>
+<section class="tables-page-section">
+    
+   <div class="row">
+    <div class="col-sm-12">
+      <div class="table-responsive">
+          <table class="table">
+            <thead>
+              <th>Sr No</th>
+              <th>Support for cause</th>
+              <th>Per Unit Price</th>
+              <th>Quantity</th>
+              <th>Total Price</th>
+              <th></th>
+            </thead>
+            <tr>
+              <th>1</th>
+              <td style="text-align: justify;">Ready to Eat Kit <br>
+<span>(packaged curries, rice, noodles, and
+high-energy biscuits)</span></td>
+              <td><div class="td-content-wrapper">
+				<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(584)" data-amount="584">584</div>
+				</div></td>
+              <td>5</td>
+              <td><div class="td-content-wrapper">
+			<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(2920)" data-amount="2920">2920</div>
+			</div></td>
+              <td><div class="td-content-wrapper">
+			<button class="donation-table"><div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(2920)" data-amount="2920">Donate Now</div></button>
+			</div></td>
+            </tr>
+            <tr>
+              <th>2</th>
+              <td style="text-align: justify;">Emergency Shelter Kit <br>
+            <span>(Includes a tent, blankets, and basic bedding materials)</span></t>
+              <td><div class="td-content-wrapper">
+				<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(2444)" data-amount="2444">2,444</div>
+				</div></td>
+              <td>5</td>
+              <td><div class="td-content-wrapper">
+			<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(12220)" data-amount="12220">12,220</div>
+			</div></td>
+              <td><div class="td-content-wrapper">
+			<button class="donation-table"><div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(12220)" data-amount="12220">Donate Now</div></button>
+			</div></td>
+            </tr>
+            <tr>
+              <th>3</th>
+              <td style="text-align: justify;">Ration Kit <br>
+<span>(Includes rice, wheat, pulses, cooking oil, sugar, salt,
+<br>and basic spices for a family of four for a week)</span></td>
+              <td><div class="td-content-wrapper">
+				<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(680)" data-amount="680">680</div>
+				</div></td>
+              <td>5</td>
+              <td><div class="td-content-wrapper">
+			<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(3400)" data-amount="3400">3,400</div>
+			</div></td>
+              <td><div class="td-content-wrapper">
+			<button class="donation-table"><div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(3400)" data-amount="3400">Donate Now</div></button>
+			</div></td>
+            </tr>
+            <tr>
+              <th>4</th>
+              <td style="text-align: justify;">Hygiene Kit<br>
+<span>(Contains soap, toothpaste, toothbrushes,
+sanitary pads,<br> and hand sanitizer)</span></td>
+              <td><div class="td-content-wrapper">
+				<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(201)" data-amount="201">201</div>
+				</div></td>
+              <td>5</td>
+              <td><div class="td-content-wrapper">
+			<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(1005)" data-amount="1005">1,005</div>
+			</div></td>
+              <td><div class="td-content-wrapper">
+			<button class="donation-table"><div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(1005)" data-amount="1005">Donate Now</div></button>
+			</div></td>
+            </tr>
+            <tr>
+              <th>5</th>
+              <td style="text-align: justify;">Medical Aid Kit<br>
+<span>(Basic first aid supplies
+and essential medicines)</span></td>
+              <td><div class="td-content-wrapper">
+				<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(575)" data-amount="575">575</div>
+				</div></td>
+              <td>5</td>
+              <td><div class="td-content-wrapper">
+			<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(2875)" data-amount="2875">2,875</div>
+			</div></td>
+              <td><div class="td-content-wrapper">
+			<button class="donation-table"><div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(2875)" data-amount="2875">Donate Now</div></button>
+			</div></td>
+            </tr>
+            <tr>
+              <th>6</th>
+              <td style="text-align: justify;">Baby Care Kit<br>
+<span>(Includes baby milk, diapers, baby wipes,
+baby formula, <br> and basic baby clothing)</span></td>
+              <td><div class="td-content-wrapper">
+				<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(104)" data-amount="104">104</div>
+				</div></td>
+              <td>5</td>
+              <td><div class="td-content-wrapper">
+			<div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(520)" data-amount="520">520</div>
+			</div></td>
+              <td><div class="td-content-wrapper">
+			<button class="donation-table"><div class="td-content" data-toggle="modal" data-target="#exampleModal" style="cursor: pointer;" onclick="myModal(520)" data-amount="520">Donate Now</div></button>
+			</div></td>
+            </tr>
+          </table>
+        </div>
+
+    </div>
+   </div>
+  </div>
+ </section>
+
+<!-- <div class="elementor-element elementor-element-e971466 elementor-widget elementor-widget-heading" data-id="e971466" data-element_type="widget" data-settings="{" _animation="" :="" fadeindown="" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="elementor-heading-title elementor-size-default">ONE CAN ALSO SUPPORT CHILDREN BY</h2>
+</div>
+</div> -->
+<section class="elementor-section elementor-top-section elementor-element elementor-element-7dcd7ac elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="7dcd7ac" data-element_type="section" data-settings="{" background_background="" :="" classic="">
+<div class="elementor-background-overlay"><br>
+</div>
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-542a949" data-id="542a949" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div data-elementor-type="wp-page" data-elementor-id="9009" class="elementor elementor-9009" style="margin-bottom: -8%;
+margin-top: -7%;">
+<section class="elementor-section elementor-top-section elementor-element elementor-element-b508c3d elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="b508c3d" data-element_type="section">
+<!-- <div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-ad84824" data-id="ad84824" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+ <section class="elementor-section elementor-inner-section elementor-element elementor-element-f2baad7 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="f2baad7" data-element_type="section">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-5f92a20 cause " data-id="5f92a20" data-element_type="column" data-settings="{" animation="" :="" fadeinleft="">
+<div class="elementor-widget-wrap elementor-element-populated" style="background-color: white; padding: 29px 29px 26px 30px;">
+<div class="elementor-element elementor-element-679db5f elementor-widget elementor-widget-heading" data-id="679db5f" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<p class="elementor-heading-title elementor-size-default parass" style="margin-left: 41px;">SUPPORT CAUSE</p>
+</div>
+</div>
+<div class="elementor-element elementor-element-23fa496 elementor-widget elementor-widget-heading" data-id="23fa496" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container" style="
+width: 61%;margin-left: 32px;">
+<img class="marimg" src="https://www.kokanngo.org/public/URL/shree.png" alt="Monthly Guardianship Support For 1 Child" title="Monthly Guardianship Support For 1 Child" />	</div>
+</div>
+<div class="elementor-element elementor-element-87f49b6 elementor-widget elementor-widget-text-editor" data-id="87f49b6" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<b class="font-weight-bold">Monthly Guardianship Support For 1 Child</b>	<br />
+<br />
+</div>
+</div>
+<div class="elementor-button-wrapper" style="margin-left: 25%;">
+<a href="./donation" class="readmores" role="button">
+<span class="elementor-button-text">Donate Now</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div> -->
+<!-- <div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-ad84824" data-id="ad84824" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated">
+ <section class="elementor-section elementor-inner-section elementor-element elementor-element-f2baad7 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="f2baad7" data-element_type="section">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-5f92a20 " data-id="5f92a20" data-element_type="column" data-settings="{" animation="" :="" fadeinleft="">
+<div class="elementor-widget-wrap elementor-element-populated" style="background-color: white; padding: 29px 29px 26px 30px;">
+<div class="elementor-element elementor-element-679db5f elementor-widget elementor-widget-heading" data-id="679db5f" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<p class="elementor-heading-title elementor-size-default parass" style="margin-left: 41px;">SUPPORT CAUSE</p>
+</div>
+</div>
+<div class="elementor-element elementor-element-23fa496 elementor-widget elementor-widget-heading" data-id="23fa496" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container" style="
+width: 61%;margin-left: 32px;">
+<img class="marimg" src="https://www.kokanngo.org/public/URL/shree1.png" alt="1 day special meal sponsorship" title="1 day special meal sponsorship" />	</div>
+</div>
+<div class="elementor-element elementor-element-87f49b6 elementor-widget elementor-widget-text-editor" data-id="87f49b6" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<b class="font-weight-bold">1 day special meal sponsorship for 28 children on any occasion or memory </b>						</div>
+</div>
+<div class="elementor-button-wrapper" style="margin-left: 25%;">
+<a href="./donation" class="readmores" role="button">
+<span class="elementor-button-text">Donate Now</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div> -->
+<!-- <div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-75d6ccf " data-id="75d6ccf" data-element_type="column" data-settings="{" animation="" :="" fadeinright="">
+<div class="elementor-widget-wrap elementor-element-populated">
+<section class="elementor-section elementor-inner-section elementor-element elementor-element-702b4aa elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="702b4aa" data-element_type="section">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-e2d3c5c" data-id="e2d3c5c" data-element_type="column">
+<div class="elementor-widget-wrap elementor-element-populated" style="background-color: white; padding: 29px 29px 26px 30px;">
+<div class="elementor-element elementor-element-23fa496 elementor-widget elementor-widget-heading" data-id="23fa496" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<p class="elementor-heading-title elementor-size-default parass" style="margin-left: 41px;">SUPPORT CAUSE</p>
+</div>
+</div>
+<div class="elementor-element elementor-element-23fa496 elementor-widget elementor-widget-heading" data-id="23fa496" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container " style="
+width: 61%;margin-left: 32px;">
+<img class="marimg" src="https://www.kokanngo.org/public/URL/shree2.png" alt="1 day Nutritious meal" title="1 day Nutritious meal" />	</div>
+</div>
+<div class="elementor-element elementor-element-5991673 elementor-widget elementor-widget-text-editor" data-id="5991673" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<b class="font-weight-bold">1 day Nutritious meal for 28 children</b>	<br />
+<br />
+</div>
+</div>
+<div class="elementor-button-wrapper" style="margin-left: 25%;">
+<a href="./donation" class="readmores" role="button">
+<span class="elementor-button-text">Donate Now</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div> -->
+</section></div>
+</div></div></div></section>
+</div>
+</div>
+</div>
+</section></div>
+</div></div>
+</section>
+<div class="elementor-container elementor-column-gap-default">
+<section class="portfolio-section" id="portfolio">
+<div class="container-fluid" style="width: 95%;">
+<ul class="row">
+	<li class="mix dev col-xl-4 col-md-4 col-12 col-sm-6 pd">
+	<img src="https://www.kokanngo.org/public/website/images/kerala-floods/1.png" alt="Gully School-1" title="Gully School-1">
+	</li>
+	<li class="mix web col-xl-4 col-md-4 col-12 col-sm-6 pd">
+	<img src="https://www.kokanngo.org/public/website/images/kerala-floods/2.png" alt="Gully School-2" title="Gully School-2">
+	</li>
+	<li class="mix wp col-xl-4 col-md-4 col-12 col-sm-6 pd">
+	<img src="https://www.kokanngo.org/public/website/images/kerala-floods/3.png" itemprop="thumbnail" alt="Gully School-3" title="Gully School-3">
+	</li>
+	<li class="mix dev col-xl-4 col-md-4 col-12 col-sm-6 pd ">
+	<img src="https://www.kokanngo.org/public/website/images/kerala-floods/4.png" itemprop="thumbnail" alt="Gully School-4" title="Gully School-4">
+	</li>
+	<li class="mix web col-xl-4 col-md-4 col-12 col-sm-6 pd ">
+	<img src="https://www.kokanngo.org/public/website/images/kerala-floods/5.png" itemprop="thumbnail" alt="Gully School-5" title="Gully School-5">
+	</li>
+	<li class="mix wp col-xl-4 col-md-4 col-12 col-sm-6 pd ">
+	<img src="https://www.kokanngo.org/public/website/images/kerala-floods/6.png" itemprop="thumbnail" alt="Gully School-6" title="Gully School-6">
+	</li>
+</ul>
+</div>
+</section>
+</div>
+<!-- the loop -->
+
+ <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+   aria-hidden="true">
+   <div class="modal-dialog" role="document">
+     <div class="modal-content">
+       <div class="modal-header">
+         <h4 class="modal-title text-xs-center"> </h4>
+         <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+           <span aria-hidden="true">�</span>
+         </button>
+       </div>
+       <div class="modal-body">
+         <form action="#" method="get" data-frontend-only="true" enctype="multipart/form-data" onsubmit="return validateForm()">
+           <div class="row">
+	<div class="col-md-12">
+	<div class="form-group mb-20">
+	<!-- <div class="radio_tabs">
+	<label class="radio_wrap" data-radio="radio_2">
+	<input type="radio" name="givetime" value="easebuzz" class="input redo" checked="" />
+	<span class="radio_mark">
+	Easebuzz
+	</span>
+	</label>
+	<label class="radio_wrap" data-radio="radio_1">
+	<input type="radio" name="givetime" value="payu" class="input redo" />
+	<span class="radio_mark">
+	Payu
+	</span>
+	</label>
+	</div> -->
+  <input type="text" class="form-control amount" name="donation_amount" placeholder="Amount" id="amount" oninput="numericFilter(this)" onblur="addcost(this.value)" required onpaste="return false;"/>
+
+<div class="paymentalert" style="color: red;"></div> <!-- To display the alert message -->	</div>
+	</div>
+	<div class="col-md-6">
+	<div class="form-group mb-20">
+	<input type="text" class="form-control" id="name" name="name" placeholder="Name*" required="" onpaste="return false;"/>
+	</div>
+	</div>
+	<div class="col-md-6">
+	<div class="form-group mb-20">
+	<input type="email" class="form-control" id="email" name="email" placeholder="Email*" required="" onpaste="return false;"/>
+	</div>
+	</div>
+	<div class="col-md-6">
+	<div class="form-group mb-20">
+	<input type="text" class="form-control" id="phone" name="phone" maxlength="10" onkeypress="numericFilter(this)" placeholder="Mobile*" minlength="10" required="" onpaste="return false;"/>
+	</div>
+	</div>
+<div class="col-md-6">
+	<div class="form-group mb-20">
+	<input type="text" class="form-control" name="pan_no" maxlength="12" minlength="12" placeholder="Pan no / Adhar no **" required="" onpaste="return false;"/>
+	</div>
+	</div>
+	<!--<div class="col-md-6">-->
+	<!--<div class="form-group mb-20">-->
+	<!--<select class="form-control" name="country" required="">-->
+	<!--<option value="">None</option>-->
+	<!--<option value="India">India</option>-->
+	<!--<option value="US">US</option>-->
+	<!--<option value="UK">UK</option>-->
+	<!--</select>-->
+	<!--</div>-->
+	<!--</div>-->
+	<!--<div class="col-md-6">-->
+	<!--<div class="form-group mb-20">-->
+	<!--<input type="text" class="form-control" name="state" placeholder="State*" required="" />-->
+	<!--</div>-->
+	<!--</div>-->
+	<!--<div class="col-md-6">-->
+	<!--<div class="form-group mb-20">-->
+	<!--<input type="text" class="form-control" name="city" placeholder="City*" required="" />-->
+	<!--</div>-->
+	<!--</div>-->
+	<!--<div class="col-md-6">-->
+	<!--<div class="form-group mb-20">-->
+	<!--<input type="text" class="form-control" name="pin_code" placeholder="Pin Code*" required="" />-->
+	<!--</div>-->
+	<!--</div>-->
+	<!--<div class="col-md-6">-->
+	<!--<div class="form-group mb-20">-->
+	<!--<select class="form-control" name="citizenship" required="">-->
+	<!--<option value="">None</option>-->
+	<!--<option value="Indian Citizen">Indian Citizen</option>-->
+	<!--<option value="Foreign Citizen" disabled="">Foreign Citizen</option>-->
+	<!--</select>-->
+	<!--</div>-->
+	<!--</div>-->
+	<div class="col-md-12">
+	<div class="form-group mb-20">
+	<input type="text" class="form-control" name="address" placeholder="Address*" required="" onpaste="return false;"/>
+	</div>
+	</div>
+	<!--<div class="col-md-6">-->
+	<!--<div class="form-group mb-20">-->
+	<!--<input type="text" class="form-control" name="pan_no" placeholder="Pan no / Adhar no **" required="" />-->
+	<!--</div>-->
+	<!--</div>-->
+	<!--<div class="col-md-6">-->
+	<!--<div class="form-group mb-20">-->
+	<!--<div class="ui calendar" id="example2">-->
+	<!--<div class="ui input left icon">-->
+	<!--<i class="calendar icon"></i>-->
+	<!--<input type="text" name="date_of_birth" placeholder="Date of birth" />-->
+	<!--</div>-->
+	<!--</div>-->
+	<!--</div>-->
+	<!--</div>-->
+	<div class="col-md-12">
+	<div class="modal-footer">
+	<input type="submit" value="Donate Now" id="donation" class=" btnn" />
+	</div>
+	</div>
+	</div>
+         </form>
+       </div>
+     </div>
+   </div>
+ </div>
+ 
+
+
+
+    
+
+
+
+<!-- ===== Wayanad/Kerala Flood page alignment fixes added without changing existing HTML format ===== -->
+
+
+
+
+
+
+
+
+
+
+  </div>
+      <!-- #page -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   Unlimited Elements Scripts  --> 
+
+
+          
+
+
+
+
+
+
+   
+
+  </main>
+
+<!-- Footer -->
+  <footer class="kn-footer">
+    <div class="kn-container">
+      <div class="kn-footer-grid">
+        <div class="kn-footer-col">
+          <h3>Organization</h3>
+          <ul>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="annual-report.html">Annual Reports</a></li>
+            <li><a href="compliance.html">Compliance &amp; 80G</a></li>
+            <li><a href="bank_details.html">Bank Details &amp; FCRA</a></li>
+            <li><a href="great_place_to_work.html">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Campaigns</h3>
+          <ul>
+            <li><a href="school_kit.html">School Kit Campaign</a></li>
+            <li><a href="saksham.html">Project Saksham</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="sulochana.html">Project Sulochana</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund_cancellation.html">Refund Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-contact">
+          <strong>Kokan NGO India</strong>
+          <span>Helpline: <a href="tel:+9102249737396">+91-022 4973 7396</a> · <a href="https://wa.me/917709585110" target="_blank" rel="noopener">+91-77095 85110</a></span>
+          <span>Email: <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a></span>
+          <span>Volunteers: <a href="mailto:volunteers@kokanngo.org">volunteers@kokanngo.org</a></span>
+          <a href="contactus.html#offices" class="kn-footer-cities">
+            <i class="fa-solid fa-location-dot"></i> Mumbai · Pune · Sindhudurg · Delhi NCR <i class="fa-solid fa-arrow-right" style="font-size:0.7rem;"></i>
+          </a>
+          <div class="kn-socials">
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="kn-footer-caution">
+        <strong>Caution Notice:</strong> Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels.
+      </div>
+
+      <div class="kn-footer-bottom">
+        <div class="kn-footer-bottom-brand">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO India">
+          <span>© 2026 Kokan NGO India. All Rights Reserved.</span>
+        </div>
+        <div style="display:flex;gap:1.15rem;flex-wrap:wrap;align-items:center;">
+          <a href="certificates.html" style="color:var(--kn-yellow);font-weight:700;">80G / 12AB / FCRA / CSR-1</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" style="color:var(--kn-on-dark);">10BD / 80G Form</a>
+          <a href="donation.html" style="color:var(--kn-yellow);font-weight:700;">Donate Now →</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/917709585110" target="_blank" rel="noopener" class="kn-whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <button type="button" class="kn-back-top" id="knBackTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

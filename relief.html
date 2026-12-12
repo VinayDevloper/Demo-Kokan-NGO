@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/relief.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <a href="#mainContent" class="kn-skip-link">Skip to main content</a>
+
+  <!-- ======================================================================
+       CLEAN SINGLE-BAR STICKY NAVBAR (ZERO TOPBAR CLUTTER)
+       ====================================================================== -->
+  <header class="kn-header" id="knHeader">
+    <div class="kn-container kn-navbar">
+      <a href="index.html" class="kn-brand" aria-label="Kokan NGO India Home">
+        <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India Logo">
+      </a>
+
+      <nav class="kn-nav" aria-label="Primary Navigation">
+        <div class="kn-nav-item">
+          <a href="index.html" class="kn-nav-link">Home</a>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="aboutus.html" class="kn-nav-link">
+            <span>About</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="aboutus.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-landmark"></i></span>
+              <span class="kn-dropdown-text"><strong>About Kokan NGO India</strong><small>Our mission, reach &amp; 14+ year journey</small></span>
+            </a>
+            <a href="vision_mission.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-compass"></i></span>
+              <span class="kn-dropdown-text"><strong>Vision, Mission &amp; Trustees</strong><small>Leadership &amp; Mission 2030 (3M+ lives)</small></span>
+            </a>
+            <a href="annual-report.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-lines"></i></span>
+              <span class="kn-dropdown-text"><strong>Annual &amp; Impact Reports</strong><small>Transparent audited financials</small></span>
+            </a>
+            <a href="certificates.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-shield-halved"></i></span>
+              <span class="kn-dropdown-text"><strong>Certificates &amp; 80G / FCRA</strong><small>12A, 80G, CSR-1 &amp; NGO Darpan</small></span>
+            </a>
+            <a href="recognition.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-trophy"></i></span>
+              <span class="kn-dropdown-text"><strong>7 National Awards</strong><small>Recognitions &amp; accreditations</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="education.html" class="kn-nav-link">
+            <span>Programs</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="education.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-book-open"></i></span>
+              <span class="kn-dropdown-text"><strong>Education Support</strong><small>School Kits, Scholarships &amp; Let's Recycle</small></span>
+            </a>
+            <a href="saksham.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-children"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Saksham &amp; Orphanages</strong><small>Flagship CCI care, Premalaya &amp; Unicorn CDC</small></span>
+            </a>
+            <a href="medical.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+              <span class="kn-dropdown-text"><strong>Medical Support</strong><small>Emergency surgeries, Sulochana &amp; health</small></span>
+            </a>
+            <a href="village_development_program.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-seedling"></i></span>
+              <span class="kn-dropdown-text"><strong>Village Development</strong><small>Women livelihoods &amp; rural skills</small></span>
+            </a>
+            <a href="wash.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-droplet"></i></span>
+              <span class="kn-dropdown-text"><strong>WaSH Program</strong><small>Clean school water &amp; menstrual hygiene</small></span>
+            </a>
+            <a href="relief.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-hands-holding-circle"></i></span>
+              <span class="kn-dropdown-text"><strong>Relief &amp; Humanitarian</strong><small>Flood relief, Feed One Feed All &amp; Justice</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="school_kit.html" class="kn-nav-link">
+            <span>Campaigns</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="school_kit.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-backpack"></i></span>
+              <span class="kn-dropdown-text"><strong>School Kit Campaign</strong><small>₹635 equips 1 rural child for school</small></span>
+            </a>
+            <a href="feed.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-bowl-food"></i></span>
+              <span class="kn-dropdown-text"><strong>Feed One Feed All</strong><small>Hot nutritious meals for the hungry</small></span>
+            </a>
+            <a href="padyatra.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-venus"></i></span>
+              <span class="kn-dropdown-text"><strong>PADyatra</strong><small>Menstrual dignity &amp; hygiene workshops</small></span>
+            </a>
+            <a href="sulochana.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-eye"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Sulochana</strong><small>Rural cataract surgery &amp; eye care</small></span>
+            </a>
+            <a href="emergency-cases.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-kit-medical"></i></span>
+              <span class="kn-dropdown-text"><strong>Emergency Medical Aid</strong><small>Urgent life-saving pediatric cases</small></span>
+            </a>
+            <a href="blanket.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-snowflake"></i></span>
+              <span class="kn-dropdown-text"><strong>Winter Blanket Drive</strong><small>Warmth for homeless families</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="csr.html" class="kn-nav-link">
+            <span>Get Involved</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="csr.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-handshake"></i></span>
+              <span class="kn-dropdown-text"><strong>CSR &amp; Corporate Partners</strong><small>High-SROI grassroots CSR execution</small></span>
+            </a>
+            <a href="contactus.html#volunteer">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-people-carry-box"></i></span>
+              <span class="kn-dropdown-text"><strong>Become a Volunteer</strong><small>Internships &amp; on-ground drives</small></span>
+            </a>
+            <a href="great_place_to_work.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <span class="kn-dropdown-text"><strong>Careers (For Job)</strong><small>Join our mission-driven field team</small></span>
+            </a>
+            <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-invoice"></i></span>
+              <span class="kn-dropdown-text"><strong>For 10BD / 80G Certificate</strong><small>Request your tax exemption form</small></span>
+            </a>
+            <a href="bank_details.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-building-columns"></i></span>
+              <span class="kn-dropdown-text"><strong>Bank Transfer &amp; FCRA</strong><small>Direct NEFT / RTGS &amp; global gifts</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="contactus.html" class="kn-nav-link">Contact</a>
+        </div>
+      </nav>
+
+      <div class="kn-nav-actions">
+        <label class="kn-nav-lang" aria-label="Select Language">
+          <i class="fa-solid fa-globe"></i>
+          <select id="knLangSelect" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+            <option value="gu">GU</option>
+            <option value="kn">KN</option>
+            <option value="ta">TA</option>
+          </select>
+        </label>
+        <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--sm">
+          <i class="fa-solid fa-heart"></i>
+          <span>Donate Now</span>
+        </a>
+        <button type="button" class="kn-menu-btn" id="knMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="knDrawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="kn-drawer-backdrop" id="knDrawerBackdrop"></div>
+  <aside class="kn-drawer" id="knDrawer" aria-label="Mobile Navigation">
+    <div class="kn-drawer-head">
+      <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India">
+      <button type="button" class="kn-drawer-close" id="knDrawerClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="kn-drawer-body">
+      <a href="index.html" class="kn-drawer-link">Home</a>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>About &amp; Impact</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="aboutus.html">About Kokan NGO India</a>
+          <a href="vision_mission.html">Vision &amp; Mission</a>
+          <a href="board_trustee.html">Board of Trustees</a>
+          <a href="annual-report.html">Annual Reports</a>
+          <a href="certificates.html">Certificates (80G / 12A / FCRA)</a>
+          <a href="recognition.html">7 National Awards</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Programs</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="education.html">Education Support Program</a>
+          <a href="saksham.html">Project Saksham (Orphanage Support)</a>
+          <a href="medical.html">Medical Support Program</a>
+          <a href="village_development_program.html">Village Development Program</a>
+          <a href="wash.html">WaSH Program</a>
+          <a href="relief.html">Relief &amp; Humanitarian Program</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Campaigns</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="school_kit.html">School Kit Campaign</a>
+          <a href="feed.html">Feed One Feed All</a>
+          <a href="padyatra.html">PADyatra (Menstrual Hygiene)</a>
+          <a href="sulochana.html">Project Sulochana (Vision Care)</a>
+          <a href="emergency-cases.html">Emergency Medical Aid</a>
+          <a href="blanket.html">Blanket Drive</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Get Involved</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="csr.html">CSR &amp; Corporate Partnership</a>
+          <a href="contactus.html#volunteer">Become a Volunteer</a>
+          <a href="donate_in_kind.html">Donate In Kind</a>
+          <a href="bank_details.html">Bank Details &amp; FCRA</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">Request 10BD / 80G</a>
+        </div>
+      </div>
+
+      <a href="contactus.html" class="kn-drawer-link">Contact Us</a>
+    </div>
+
+    <div class="kn-drawer-foot">
+      <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--block">
+        <i class="fa-solid fa-heart"></i> Donate Now (₹300/mo min)
+      </a>
+      <div class="kn-drawer-contact">
+        <a href="tel:+9102249737396"><i class="fa-solid fa-phone"></i> +91-022 4973 7396</a>
+        <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="subpage-content">
+
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+                <!-- Preloader -->
+     <!--    <div class="preloader">
+            <div class="preloader__image"></div>
+        </div> -->
+        <!-- /.preloader -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div id="page" class="site page-wrapper">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+<!--  -->
+
+
+
+
+	       
+
+ 
+
+ 
+    <!-- ============================================================
+    HERO SECTION
+    ============================================================ -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-center justify-center text-center">
+                <div class="col col-12">
+                    <h1>INDIA needs you <span class="highlight">Today!</span></h1>
+                    <p class="subtitle">Surviving brothers and sisters need your help!</p>
+                    <div class="mt-24">
+                        <a href="../donation" class="btn">Donate Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    HERO BANNER IMAGE
+    ============================================================ -->
+    <div class="container-fluid" style="padding:0;">
+        <img src="assets/images/subpages/53dc3dbf_flood-relief-wenbsite-cover-page.jpg"
+        width="100%"
+        alt="Disaster Relief Program"
+        style="display:block; width:100%; height:auto; max-height:600px; object-fit:cover;" />
+    </div>
+
+    <!-- ============================================================
+    DISASTER RELIEF TITLE
+    ============================================================ -->
+    <section class="section-sm">
+        <div class="container">
+            <div class="row justify-center text-center">
+                <div class="col col-12">
+                    <h2 class="heading-xl text-primary">Disaster Relief</h2>
+                    <div class="divider"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    HELP INDIA FLOOD SURVIVORS
+    ============================================================ -->
+    <section>
+        <div class="container">
+            <div class="info-block">
+                <div class="info-image">
+                    <img src="assets/images/subpages/182c2dd3_img1.png" alt="Support India" />
+                </div>
+                <div class="info-content">
+                    <span class="label">Support India</span>
+                    <h2>Help India flood survivors <span class="secondary">rebuild their lives.</span></h2>
+                    <p>
+                        Heavy rains have caused major destruction in India and the state is on the
+                        verge of experiencing one of the worst floods ever. Rivers across the state
+                        are at risk of overflowing, affecting the lives and livelihoods of the innocents.
+                        Our Disaster Relief Team is preparing to provide assistance to flood fighters
+                        by developing an action plan to help them overcome a disaster. As per the current
+                        situation, food, water, and medical assistance are the ultimate needs of the hour.
+                    </p>
+                    <a href="../donation" class="btn mt-16">Donate Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    DISASTER PREPAREDNESS
+    ============================================================ -->
+    <section class="section-light">
+        <div class="container">
+            <div class="row">
+                <div class="col col-12">
+                    <h2 class="heading-lg text-primary text-center mb-32">Disaster Preparedness</h2>
+                    <p class="text-body text-center mb-32" style="max-width:900px; margin-left:auto; margin-right:auto;">
+                        Around 85% of India's territory is vulnerable to natural disasters, and marginalised communities,
+                        especially children are most affected. Our disaster preparedness plan aims to reduce vulnerability
+                        and build community-level resilience by developing strategies that are truly effective in protecting
+                        lives and livelihoods. We work at the grassroots level with communities and local organisations,
+                        so we can better respond to local priorities and build on local capabilities.
+                    </p>
+                    <div style="border-radius:var(--radius); overflow:hidden;">
+                        <img src="assets/images/subpages/63d941fd_features.png" alt="Disaster Preparedness" style="width:100%; display:block;" />
+                    </div>
+                    <div class="mt-32 accent-box">
+                        <h3 class="heading-md">
+                            Around 85% of India's territory is vulnerable to natural disasters, and marginalised communities
+                            especially children, <span class="highlight-text">are most affected.</span>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    WORKING AT GRASSROOTS (with background)
+    ============================================================ -->
+    <section class="section-bg" style="background-image: url('assets/images/subpages/3b45ee99_Background2.png'); position: relative; overflow: hidden;">
+    <!-- Dark Overlay with Blur -->
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: #31259ea1; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); z-index: 1;"></div>
+    
+    <div class="container" style="position: relative; z-index: 2;">
+        <div class="info-block reverse">
+            <div class="info-image" style="border-radius: 16px; overflow: hidden;">
+                <img src="assets/images/subpages/5b43f81c_img2.png" alt="Floods" style="width:100%; height:100%; object-fit:cover;" />
+            </div>
+            <div class="info-content" style="color: #ffffff;">
+                <h2 style="color: #ffffff;">Working at grassroots level, working for the <span style="color: #FF6600;">welfare of people!</span></h2>
+                <p style="color: rgba(255,255,255,0.92); font-weight: 500;">
+                    <strong style="color: #FF6600;">Floods are a</strong> taking the lives of more than 7 lakh
+                    individuals every year. Hectares of crops are destroyed, and thousands of people are trapped
+                    and stranded as a result of this destructive situation. All over the world, 90% of all disasters
+                    are water related. Every year, 30 million people are displaced due to sudden disasters.
+                </p>
+                <p style="color: rgba(255,255,255,0.92); font-weight: 500;">
+                    Kokan's disaster management initiative is mainly to work in the flood-affected localities,
+                    respond to the needs of the community and ensure that the areas are resettled, which can lead
+                    to the community re-living their lives and settling themselves into their daily routine.
+                </p>
+                <p style="color: rgba(255,255,255,0.92); font-weight: 500;">
+                    During the whole process, our objective is to provide urgent access to food, health, and hygiene
+                    and resettle the affected areas.
+                </p>
+                <a href="../donation" class="btn mt-16" style="background: #FF6600; border: none;">Donate Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ============================================================
+    PROVIDING RELIEF & BUILDING RESILIENCE (two cards)
+    ============================================================ -->
+    <section>
+        <div class="container">
+            <div class="row equal-height gap-24">
+                <div class="col col-6">
+                    <div class="card" style="background:var(--light-bg); border-color:transparent; text-align:left; align-items:flex-start;">
+                        <h3 class="heading-md text-primary">Providing relief</h3>
+                        <p class="text-body mt-16" style="flex:1;">
+                            The relief programme is promoting security and a sustainable lifestyle for millions of people
+                            around the world. Ensure medication, equip victims with life-saving medical supplies, hygiene
+                            products, and food.
+                        </p>
+                        <div style="width:100%; margin-top:16px;">
+                            <a href="../donation" class="btn btn-sm" style="min-width:auto; padding:10px 28px;">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-6">
+                    <div class="card" style="background:var(--light-bg); border-color:transparent; text-align:left; align-items:flex-start;">
+                        <h3 class="heading-md text-secondary">Building resilience</h3>
+                        <p class="text-body mt-16" style="flex:1;">
+                            With all the means and support, the initiative aims to provide quick methods to lessen the
+                            effects of disaster. It aims to integrate flood management more closely with community
+                            resilience to create sustainability.
+                        </p>
+                        <div style="width:100%; margin-top:16px;">
+                            <a href="../donation" class="btn btn-secondary btn-sm" style="min-width:auto; padding:10px 28px;">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    WE WORK / WE RESPOND / WE RESETTLE (Hexagon boxes)
+    ============================================================ -->
+    <section class="section-light">
+        <div class="container">
+            <div class="row justify-center gap-24 text-center">
+                <!-- We Work -->
+                <div class="col col-4">
+                    <div class="hexagon-box">
+                        <div class="hex-icon">
+                            <img src="assets/images/subpages/c539434f_Yellow-circle-1.png" alt="We Work" />
+                        </div>
+                        <h3 class="hex-title">We Work</h3>
+                        <p class="hex-text">For those who need support during a crisis.</p>
+                    </div>
+                </div>
+                <!-- We Respond -->
+                <div class="col col-4">
+                    <div class="hexagon-box">
+                        <div class="hex-icon">
+                            <img src="assets/images/subpages/4a023640_Yellow-circle-2.png" alt="We Respond" />
+                        </div>
+                        <h3 class="hex-title alt">We Respond</h3>
+                        <p class="hex-text">To them with facilities and reaching out to extend a helping hand.</p>
+                    </div>
+                </div>
+                <!-- We Resettle -->
+                <div class="col col-4">
+                    <div class="hexagon-box">
+                        <div class="hex-icon">
+                            <img src="assets/images/subpages/d898654a_Yellow-circle-3.png" alt="We Resettle" />
+                        </div>
+                        <h3 class="hex-title">We resettle</h3>
+                        <p class="hex-text">We begin the process of rebuilding with the help of on-the-ground supporters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    IMPLEMENTATION
+    ============================================================ -->
+    <section class="section-sm">
+        <div class="container">
+            <div class="row justify-center text-center">
+                <div class="col col-12">
+                    <h2 class="heading-xl text-primary">Implementation</h2>
+                    <div class="divider"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    INDIA FLOOD RELIEF
+    ============================================================ -->
+    <section>
+        <div class="container">
+            <div class="info-block">
+                <div class="info-image">
+                    <img src="assets/images/subpages/8f984ec4_img5.png" alt="India flood relief" />
+                </div>
+                <div class="info-content">
+                    <span class="label">India flood relief</span>
+                    <h2>India <span class="primary">flood relief</span></h2>
+                    <p>
+                        India was one of the worst affected states due to the monsoon. Many have lost their homes,
+                        properties, and lives due to landslides and flooding. Most badly affected places like Chiplun,
+                        Ratnagiri, Kolhapur, Khed, Lonavala, Pune, Palghar, and Satara witnessed the drastic face of the
+                        monsoon. In Chiplun, residents were stranded after the Vashishti river, the lifeline to the city,
+                        overflowed. Nearly 2.5 million people were displaced, making the cities cry for help.
+                    </p>
+                    <p>
+                        We supported them with blankets, water, soaps, sanitisers, towels, toothbrushes, sanitary pads,
+                        animal food and other essential necessities. To aid in the recovery of the community infrastructure,
+                        we undertook activities like shelter repairs, well cleaning, and community centre repairs. Our
+                        overall project plan also included the distribution of bleaching powder, capacity building, and
+                        awareness-raising.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    MOBILE VIEW 1 (hidden on desktop, shown on mobile/tablet)
+    ============================================================ -->
+    <div class="mobileview1" style="display:none;">
+        <section>
+            <div class="container">
+                <div class="info-block">
+                    <div class="info-image">
+                        <img src="assets/images/subpages/7b092e9f_img4.png" alt="Working at grassroots level..." />
+                    </div>
+                    <div class="info-content">
+                        <h2 style="color:var(--primary);">Working at grassroots level, working for the <span style="color:var(--secondary);">welfare of people!</span></h2>
+                        <p>
+                            Every year, floods claim the lives of over 7 lakh people. Hectares of crops are destroyed,
+                            and thousands of people are trapped and stranded as a result of this destructive situation.
+                            All over the world, 90% of all disasters are water-related. Every year, 30 million people are
+                            displaced due to sudden disasters.
+                        </p>
+                        <p>
+                            Kokan's disaster management initiative is mainly to work in the flood-affected localities,
+                            respond to the needs of the community and ensure that the areas are resettled, which can lead
+                            to the community reliving their lives and settling themselves into their daily routine. During
+                            the whole process, our objective is to provide urgent access to food, health, and hygiene and
+                            resettle the affected areas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================================
+    MOBILE VIEW 2 (visible on desktop, hidden on mobile/tablet)
+    ============================================================ -->
+    <div class="mobileview2" style="display:contents;">
+        <section>
+            <div class="container">
+                <div class="info-block reverse">
+                    <div class="info-image">
+                        <img src="assets/images/subpages/7b092e9f_img4.png" alt="Working at grassroots level..." />
+                    </div>
+                    <div class="info-content">
+                        <h2 style="color:var(--primary);">Working at grassroots level, working for the <span style="color:var(--secondary);">welfare of people!</span></h2>
+                        <p>
+                            Every year, floods claim the lives of over 7 lakh people. Hectares of crops are destroyed,
+                            and thousands of people are trapped and stranded as a result of this destructive situation.
+                            All over the world, 90% of all disasters are water-related. Every year, 30 million people are
+                            displaced due to sudden disasters.
+                        </p>
+                        <p>
+                            Kokan's disaster management initiative is mainly to work in the flood-affected localities,
+                            respond to the needs of the community and ensure that the areas are resettled, which can lead
+                            to the community reliving their lives and settling themselves into their daily routine. During
+                            the whole process, our objective is to provide urgent access to food, health, and hygiene and
+                            resettle the affected areas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================================
+    KERALA FLOOD RELIEF
+    ============================================================ -->
+    <section class="section-light">
+        <div class="container">
+            <div class="info-block">
+                <div class="info-image">
+                    <img src="assets/images/subpages/ccce8f76_img3.png" alt="Kerala Flood Relief" />
+                </div>
+                <div class="info-content">
+                    <span class="label">Kerala flood relief</span>
+                    <h2>Kerala <span class="primary">flood relief</span></h2>
+                    <p>
+                        In August 2018, Kerala experienced heavier rainfall, leading to severe floods across the state
+                        and landslides in the mountainous districts of Idukki and Wayanad. In addition, out of 54 dams
+                        in Kerala, heavy rains caused 35 dams to release excess water, adding to the increased water levels.
+                        Floods and landslides in Idukki and Wayanad caused destruction and loss. We responded promptly and
+                        in a coordinated manner. In addition to food, we also mobilised other important products such as
+                        hygiene kits, soaps, water containers, utensils, bed sheets, blankets, clothing, water purifiers,
+                        and similar items that could be used by survivors in relief camps.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    4 DONATION CARDS (equal height)
+    ============================================================ -->
+    <section>
+        <div class="container">
+            <div class="row equal-height gap-24">
+                <!-- Card 1: Food & Water -->
+                <div class="col col-3">
+                    <div class="card">
+                        <div class="card-icon">
+                            <img src="assets/images/subpages/c539434f_Yellow-circle-1.png" alt="Food & Water" />
+                        </div>
+                        <h4 class="card-title">Food &amp; Water</h4>
+                        <p class="card-text">Your support will feed those who are already suffering.</p>
+                        <a href="../donation" class="btn card-btn">Donate Now</a>
+                    </div>
+                </div>
+                <!-- Card 2: Hygiene & Sanitation -->
+                <div class="col col-3">
+                    <div class="card card-secondary">
+                        <div class="card-icon">
+                            <img src="assets/images/subpages/4a023640_Yellow-circle-2.png" alt="Hygiene & Sanitation" />
+                        </div>
+                        <h4 class="card-title">Hygiene &amp; Sanitation</h4>
+                        <p class="card-text">Your support will keep them healthy.</p>
+                        <a href="../donation" class="btn btn-secondary card-btn">Donate Now</a>
+                    </div>
+                </div>
+                <!-- Card 3: Repair & construct -->
+                <div class="col col-3">
+                    <div class="card">
+                        <div class="card-icon">
+                            <img src="assets/images/subpages/d898654a_Yellow-circle-3.png" alt="Repair & construct" />
+                        </div>
+                        <h4 class="card-title">Repair &amp; construct</h4>
+                        <p class="card-text">Join us to rebuild their lives.</p>
+                        <a href="../donation" class="btn card-btn">Donate Now</a>
+                    </div>
+                </div>
+                <!-- Card 4: Shelter -->
+                <div class="col col-3">
+                    <div class="card card-secondary">
+                        <div class="card-icon">
+                            <img src="assets/images/subpages/c539434f_Yellow-circle-1.png" alt="Shelter" />
+                        </div>
+                        <h4 class="card-title">Shelter</h4>
+                        <p class="card-text">Support them a home with basic facilities.</p>
+                        <a href="../donation" class="btn btn-secondary card-btn">Donate Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    OUR ACHIEVEMENT GALLERY
+    ============================================================ -->
+    <section class="section-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col col-12">
+                    <h2 class="heading-xl text-primary mb-32">Our Achievement</h2>
+                    <div class="divider"></div>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="assets/images/subpages/b1f0017b_IMG_7980.png" alt="Achievement 1" /></div>
+                <div class="gallery-item"><img src="assets/images/subpages/42616cbd_IMG_8044.png" alt="Achievement 2" /></div>
+                <div class="gallery-item"><img src="assets/images/subpages/2b886db5_Layer-8.png" alt="Achievement 3" /></div>
+                <div class="gallery-item"><img src="assets/images/subpages/9b29b278_Layer-9.png" alt="Achievement 4" /></div>
+                <div class="gallery-item"><img src="assets/images/subpages/e1bded4c_Layer-10.png" alt="Achievement 5" /></div>
+                <div class="gallery-item"><img src="assets/images/subpages/1caffb7c_Layer-11.png" alt="Achievement 6" /></div>
+                <div class="gallery-item"><img src="assets/images/subpages/82c707aa_Layer-12.png" alt="Achievement 7" /></div>
+                <div class="gallery-item"><img src="assets/images/subpages/8434bdb3_Layer-14.png" alt="Achievement 8" /></div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+  </div>
+      <!-- #page -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   Unlimited Elements Scripts  --> 
+
+
+          
+
+
+
+
+
+
+   
+
+  </main>
+
+<!-- Footer -->
+  <footer class="kn-footer">
+    <div class="kn-container">
+      <div class="kn-footer-grid">
+        <div class="kn-footer-col">
+          <h3>Organization</h3>
+          <ul>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="annual-report.html">Annual Reports</a></li>
+            <li><a href="compliance.html">Compliance &amp; 80G</a></li>
+            <li><a href="bank_details.html">Bank Details &amp; FCRA</a></li>
+            <li><a href="great_place_to_work.html">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Campaigns</h3>
+          <ul>
+            <li><a href="school_kit.html">School Kit Campaign</a></li>
+            <li><a href="saksham.html">Project Saksham</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="sulochana.html">Project Sulochana</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund_cancellation.html">Refund Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-contact">
+          <strong>Kokan NGO India</strong>
+          <span>Helpline: <a href="tel:+9102249737396">+91-022 4973 7396</a> · <a href="https://wa.me/917709585110" target="_blank" rel="noopener">+91-77095 85110</a></span>
+          <span>Email: <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a></span>
+          <span>Volunteers: <a href="mailto:volunteers@kokanngo.org">volunteers@kokanngo.org</a></span>
+          <a href="contactus.html#offices" class="kn-footer-cities">
+            <i class="fa-solid fa-location-dot"></i> Mumbai · Pune · Sindhudurg · Delhi NCR <i class="fa-solid fa-arrow-right" style="font-size:0.7rem;"></i>
+          </a>
+          <div class="kn-socials">
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="kn-footer-caution">
+        <strong>Caution Notice:</strong> Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels.
+      </div>
+
+      <div class="kn-footer-bottom">
+        <div class="kn-footer-bottom-brand">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO India">
+          <span>© 2026 Kokan NGO India. All Rights Reserved.</span>
+        </div>
+        <div style="display:flex;gap:1.15rem;flex-wrap:wrap;align-items:center;">
+          <a href="certificates.html" style="color:var(--kn-yellow);font-weight:700;">80G / 12AB / FCRA / CSR-1</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" style="color:var(--kn-on-dark);">10BD / 80G Form</a>
+          <a href="donation.html" style="color:var(--kn-yellow);font-weight:700;">Donate Now →</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/917709585110" target="_blank" rel="noopener" class="kn-whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <button type="button" class="kn-back-top" id="knBackTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

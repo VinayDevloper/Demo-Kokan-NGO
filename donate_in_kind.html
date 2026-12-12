@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/donate_in_kind.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <a href="#mainContent" class="kn-skip-link">Skip to main content</a>
+
+  <!-- ======================================================================
+       CLEAN SINGLE-BAR STICKY NAVBAR (ZERO TOPBAR CLUTTER)
+       ====================================================================== -->
+  <header class="kn-header" id="knHeader">
+    <div class="kn-container kn-navbar">
+      <a href="index.html" class="kn-brand" aria-label="Kokan NGO India Home">
+        <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India Logo">
+      </a>
+
+      <nav class="kn-nav" aria-label="Primary Navigation">
+        <div class="kn-nav-item">
+          <a href="index.html" class="kn-nav-link">Home</a>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="aboutus.html" class="kn-nav-link">
+            <span>About</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="aboutus.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-landmark"></i></span>
+              <span class="kn-dropdown-text"><strong>About Kokan NGO India</strong><small>Our mission, reach &amp; 14+ year journey</small></span>
+            </a>
+            <a href="vision_mission.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-compass"></i></span>
+              <span class="kn-dropdown-text"><strong>Vision, Mission &amp; Trustees</strong><small>Leadership &amp; Mission 2030 (3M+ lives)</small></span>
+            </a>
+            <a href="annual-report.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-lines"></i></span>
+              <span class="kn-dropdown-text"><strong>Annual &amp; Impact Reports</strong><small>Transparent audited financials</small></span>
+            </a>
+            <a href="certificates.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-shield-halved"></i></span>
+              <span class="kn-dropdown-text"><strong>Certificates &amp; 80G / FCRA</strong><small>12A, 80G, CSR-1 &amp; NGO Darpan</small></span>
+            </a>
+            <a href="recognition.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-trophy"></i></span>
+              <span class="kn-dropdown-text"><strong>7 National Awards</strong><small>Recognitions &amp; accreditations</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="education.html" class="kn-nav-link">
+            <span>Programs</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="education.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-book-open"></i></span>
+              <span class="kn-dropdown-text"><strong>Education Support</strong><small>School Kits, Scholarships &amp; Let's Recycle</small></span>
+            </a>
+            <a href="saksham.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-children"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Saksham &amp; Orphanages</strong><small>Flagship CCI care, Premalaya &amp; Unicorn CDC</small></span>
+            </a>
+            <a href="medical.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+              <span class="kn-dropdown-text"><strong>Medical Support</strong><small>Emergency surgeries, Sulochana &amp; health</small></span>
+            </a>
+            <a href="village_development_program.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-seedling"></i></span>
+              <span class="kn-dropdown-text"><strong>Village Development</strong><small>Women livelihoods &amp; rural skills</small></span>
+            </a>
+            <a href="wash.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-droplet"></i></span>
+              <span class="kn-dropdown-text"><strong>WaSH Program</strong><small>Clean school water &amp; menstrual hygiene</small></span>
+            </a>
+            <a href="relief.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-hands-holding-circle"></i></span>
+              <span class="kn-dropdown-text"><strong>Relief &amp; Humanitarian</strong><small>Flood relief, Feed One Feed All &amp; Justice</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="school_kit.html" class="kn-nav-link">
+            <span>Campaigns</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="school_kit.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-backpack"></i></span>
+              <span class="kn-dropdown-text"><strong>School Kit Campaign</strong><small>₹635 equips 1 rural child for school</small></span>
+            </a>
+            <a href="feed.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-bowl-food"></i></span>
+              <span class="kn-dropdown-text"><strong>Feed One Feed All</strong><small>Hot nutritious meals for the hungry</small></span>
+            </a>
+            <a href="padyatra.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-venus"></i></span>
+              <span class="kn-dropdown-text"><strong>PADyatra</strong><small>Menstrual dignity &amp; hygiene workshops</small></span>
+            </a>
+            <a href="sulochana.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-eye"></i></span>
+              <span class="kn-dropdown-text"><strong>Project Sulochana</strong><small>Rural cataract surgery &amp; eye care</small></span>
+            </a>
+            <a href="emergency-cases.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-kit-medical"></i></span>
+              <span class="kn-dropdown-text"><strong>Emergency Medical Aid</strong><small>Urgent life-saving pediatric cases</small></span>
+            </a>
+            <a href="blanket.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-snowflake"></i></span>
+              <span class="kn-dropdown-text"><strong>Winter Blanket Drive</strong><small>Warmth for homeless families</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="csr.html" class="kn-nav-link">
+            <span>Get Involved</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+          <div class="kn-dropdown">
+            <a href="csr.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-handshake"></i></span>
+              <span class="kn-dropdown-text"><strong>CSR &amp; Corporate Partners</strong><small>High-SROI grassroots CSR execution</small></span>
+            </a>
+            <a href="contactus.html#volunteer">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-people-carry-box"></i></span>
+              <span class="kn-dropdown-text"><strong>Become a Volunteer</strong><small>Internships &amp; on-ground drives</small></span>
+            </a>
+            <a href="great_place_to_work.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <span class="kn-dropdown-text"><strong>Careers (For Job)</strong><small>Join our mission-driven field team</small></span>
+            </a>
+            <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-file-invoice"></i></span>
+              <span class="kn-dropdown-text"><strong>For 10BD / 80G Certificate</strong><small>Request your tax exemption form</small></span>
+            </a>
+            <a href="bank_details.html">
+              <span class="kn-dropdown-icon"><i class="fa-solid fa-building-columns"></i></span>
+              <span class="kn-dropdown-text"><strong>Bank Transfer &amp; FCRA</strong><small>Direct NEFT / RTGS &amp; global gifts</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="kn-nav-item">
+          <a href="contactus.html" class="kn-nav-link">Contact</a>
+        </div>
+      </nav>
+
+      <div class="kn-nav-actions">
+        <label class="kn-nav-lang" aria-label="Select Language">
+          <i class="fa-solid fa-globe"></i>
+          <select id="knLangSelect" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+            <option value="gu">GU</option>
+            <option value="kn">KN</option>
+            <option value="ta">TA</option>
+          </select>
+        </label>
+        <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--sm">
+          <i class="fa-solid fa-heart"></i>
+          <span>Donate Now</span>
+        </a>
+        <button type="button" class="kn-menu-btn" id="knMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="knDrawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="kn-drawer-backdrop" id="knDrawerBackdrop"></div>
+  <aside class="kn-drawer" id="knDrawer" aria-label="Mobile Navigation">
+    <div class="kn-drawer-head">
+      <img src="assets/images/header/logo-he.webp" alt="Kokan NGO India">
+      <button type="button" class="kn-drawer-close" id="knDrawerClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="kn-drawer-body">
+      <a href="index.html" class="kn-drawer-link">Home</a>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>About &amp; Impact</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="aboutus.html">About Kokan NGO India</a>
+          <a href="vision_mission.html">Vision &amp; Mission</a>
+          <a href="board_trustee.html">Board of Trustees</a>
+          <a href="annual-report.html">Annual Reports</a>
+          <a href="certificates.html">Certificates (80G / 12A / FCRA)</a>
+          <a href="recognition.html">7 National Awards</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Programs</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="education.html">Education Support Program</a>
+          <a href="saksham.html">Project Saksham (Orphanage Support)</a>
+          <a href="medical.html">Medical Support Program</a>
+          <a href="village_development_program.html">Village Development Program</a>
+          <a href="wash.html">WaSH Program</a>
+          <a href="relief.html">Relief &amp; Humanitarian Program</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Campaigns</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="school_kit.html">School Kit Campaign</a>
+          <a href="feed.html">Feed One Feed All</a>
+          <a href="padyatra.html">PADyatra (Menstrual Hygiene)</a>
+          <a href="sulochana.html">Project Sulochana (Vision Care)</a>
+          <a href="emergency-cases.html">Emergency Medical Aid</a>
+          <a href="blanket.html">Blanket Drive</a>
+        </div>
+      </div>
+
+      <div class="kn-drawer-group">
+        <button type="button" class="kn-drawer-link kn-drawer-toggle">
+          <span>Get Involved</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="kn-drawer-sub">
+          <a href="csr.html">CSR &amp; Corporate Partnership</a>
+          <a href="contactus.html#volunteer">Become a Volunteer</a>
+          <a href="donate_in_kind.html">Donate In Kind</a>
+          <a href="bank_details.html">Bank Details &amp; FCRA</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener">Request 10BD / 80G</a>
+        </div>
+      </div>
+
+      <a href="contactus.html" class="kn-drawer-link">Contact Us</a>
+    </div>
+
+    <div class="kn-drawer-foot">
+      <a href="donation.html" class="kn-btn kn-btn--primary kn-btn--block">
+        <i class="fa-solid fa-heart"></i> Donate Now (₹300/mo min)
+      </a>
+      <div class="kn-drawer-contact">
+        <a href="tel:+9102249737396"><i class="fa-solid fa-phone"></i> +91-022 4973 7396</a>
+        <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="subpage-content">
+
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+                <!-- Preloader -->
+     <!--    <div class="preloader">
+            <div class="preloader__image"></div>
+        </div> -->
+        <!-- /.preloader -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div id="page" class="site page-wrapper">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+<!--  -->
+
+
+
+
+	       
+
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kokan NGO � Donate & Drop-off</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+</head>
+<body>
+
+<!-- HERO -->
+<main class="bg-grid" id="main-grid">
+  <div class="container" style="text-align:center;">
+    <div class="badge"><i class="fa-solid fa-hand-holding-heart" style="color:#ec6803;"></i> Kokan Kala Va Shikshan Vikas Sanstha</div>
+    <h1 class="headline">Donate Clothes, Books,<br>Toys <span class="highlight-orange">&amp; More</span></h1>
+    <p class="description">Give your unused items a second life. We collect clothes, books, toys, and essentials to support underprivileged children, women, and families.</p>
+    <div class="button-group">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdcMbqWCXErXh6x9VNRQIvIFBKzHCDnz0Zrl6rg_v9XyH0J_Q/viewform" target="_blank"><button class="btn-pickup"><i class="fa-solid fa-truck-fast"></i> Schedule Pickup</button></a>
+      <button class="btn-outline" onclick="document.getElementById('locations').scrollIntoView({behavior:'smooth'});"><i class="fa-solid fa-location-dot"></i> Drop Center</button>
+    </div>
+    <div class="illustration-wrapper">
+      <div class="road"></div>
+      <div class="bus-container">
+        <div class="bus-body">
+          <div class="bus-tag">KOKAN NGO</div>
+          <div class="windows-row"><div class="bus-window"></div><div class="bus-window"></div><div class="bus-window"></div><div class="bus-window"></div></div>
+          <div class="bus-details"><span class="light-yellow"></span><span class="stripe-line"></span><span class="light-red"></span></div>
+          <div class="wheel wheel-left"></div>
+          <div class="wheel wheel-right"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- WHAT YOU CAN DONATE -->
+<section class="donate-grid-section">
+  <div class="container">
+    <div class="section-subtitle" style="text-align:center;">What You Can Donate</div>
+    <h2 class="section-title" style="text-align:center;">Every Item Makes a <span>Difference</span></h2>
+    <p class="section-desc" style="text-align:center;">Find donation pickup near you - from old clothes to unused furniture, everything finds a new home.</p>
+    <div class="donate-grid">
+      <div class="donate-card" onclick="showToast('Pickup: Clothes & Apparel')">
+        <div class="card-icon-container"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><path d="M20.38 3.46L16 6a2 2 0 0 1-2-1V2H10v3a2 2 0 0 1-2 1L3.62 3.46a1 1 0 0 0-1.37.37l-2 3.46a1 1 0 0 0 .37 1.37L4 10.5V20a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10.5l3.38-2.3a1 1 0 0 0 .37-1.37l-2-3.46a1 1 0 0 0-1.37-.37z"/></svg></div>
+        <h3>Clothes & Apparel</h3><p>Donate old clothes, blankets, shoes, and winter wear to keep people warm.</p>
+      </div>
+      <div class="donate-card" onclick="showToast('Pickup: Books & Stationery')">
+        <div class="card-icon-container"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+        <h3>Books & Stationery</h3><p>School textbooks, novels, drawing kits, notebooks - knowledge is the greatest gift.</p>
+      </div>
+      <div class="donate-card" onclick="showToast('Pickup: Furniture')">
+        <div class="card-icon-container"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></div>
+        <h3>Furniture</h3><p>Tables, chairs, beds, cupboards - with seamless doorstep logistics.</p>
+      </div>
+      <div class="donate-card" onclick="showToast('Pickup: Toys & Games')">
+        <div class="card-icon-container"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><line x1="2" y1="12" x2="22" y2="12"/></svg></div>
+        <h3>Toys & Games</h3><p>Board games, puzzles, dolls, action figures - bring smiles to children.</p>
+      </div>
+      <div class="donate-card" onclick="showToast('Pickup: Electronics')">
+        <div class="card-icon-container"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>Electronics</h3><p>Old laptops, mobiles, tablets - empower digital classrooms.</p>
+      </div>
+      <div class="donate-card" onclick="showToast('Pickup: Kitchen & Utensils')">
+        <div class="card-icon-container"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v8H2z"/><line x1="6" y1="2" x2="6" y2="22"/></svg></div>
+        <h3>Kitchen & Utensils</h3><p>Plates, steel containers, cookers - set up rural family kitchens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW DONATION WORKS -->
+<section class="works-section">
+  <div class="container">
+    <div class="section-subtitle" style="text-align:center;">How Donation Works</div>
+    <h2 class="section-title" style="text-align:center;">3 Simple Steps to Make a Big Impact</h2>
+    <p class="section-desc" style="text-align:center;">Our streamlined logistics ensure your kind donation reaches the correct recipient quickly.</p>
+    <div class="steps-container">
+      <div class="step-card"><div class="step-badge">1</div><div class="step-icon-box"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><h3>Tell Us What You Have</h3><p>Fill a short digital pickup form detailing items and address. Takes 2 mins.</p></div>
+      <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+      <div class="step-card"><div class="step-badge">2</div><div class="step-icon-box"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2" ry="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3>We Pick Up From Your Door</h3><p>A verified NGO partner collects items responsibly. Minimal charges apply.</p></div>
+      <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+      <div class="step-card"><div class="step-badge">3</div><div class="step-icon-box"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ec6803" stroke-width="2"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div><h3>Items Reach Those in Need</h3><p>Safely routed to schools, orphanages, and rural shelters across Kokan.</p></div>
+    </div>
+    <div class="works-cta-wrapper"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdcMbqWCXErXh6x9VNRQIvIFBKzHCDnz0Zrl6rg_v9XyH0J_Q/viewform" target="_blank"><button class="btn-pickup">Schedule Pickup Now</button></a></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS & FAQ -->
+<section class="impact-faq-section">
+  <div class="container">
+    <div class="impact-faq-grid">
+      <div>
+        <div class="section-subtitle">Voices of Impact</div>
+        <h2 class="section-title">From Our <span>Donors &amp; NGOs</span></h2>
+        <div class="testimonial-panel">
+          <div class="testimonial-header-area">
+            <svg class="quote-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <div class="slider-controls"><button class="slider-btn" id="prevTesti"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg></button><button class="slider-btn" id="nextTesti"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></button></div>
+          </div>
+          <div class="testimonial-slider-container">
+            <div class="testimonial-slide active"><p class="slide-text">"Kokan NGO India is an incredible initiative. They provide excellent doorstep pickups, making donation extremely seamless. I decided to give away my older furniture and steel utensils, and their coordination was absolute gold!"</p><div class="donor-profile"><div class="donor-avatar">SS</div><div><div class="donor-name">Shalini Singh</div></div></div></div>
+            <div class="testimonial-slide"><p class="slide-text">"On behalf of Vanarai Team, I would like to congratulate Kokan NGO India for creating a robust logistical bridge between urban cities and rural tribal belts. Hundreds of children have received stationery packages."</p><div class="donor-profile"><div class="donor-avatar" style="background:#3b82f6;">VV</div><div><div class="donor-name">Vaishnavi Vidwans</div></div></div></div>
+            <div class="testimonial-slide"><p class="slide-text">"The entire scheduling process was professional and quick. My old laptop has now been restored and is actively being utilized by primary students in rural Maharashtra schools. Thank you, Kokan Team."</p><div class="donor-profile"><div class="donor-avatar" style="background:#ffb800; color:#2b1b9a;">RM</div><div><div class="donor-name">Rahul Mehra</div></div></div></div>
+          </div>
+          <div class="dots-indicator"><div class="dot active" data-index="0"></div><div class="dot" data-index="1"></div><div class="dot" data-index="2"></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="section-subtitle">Get Answers</div>
+        <h2 class="section-title">FAQ</h2>
+        <div class="faq-panel" id="faqPanel">
+          <div class="faq-item"><button class="faq-trigger"><span>What types of items can I donate?</span><div class="faq-icon-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2b1b9a" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-content"><div class="faq-inner-text">You can donate clean garments, functional electronics (laptops, phones), storybooks, school supplies, furniture, baby toys, and kitchen utensils. Please ensure items are usable.</div></div></div>
+          <div class="faq-item"><button class="faq-trigger"><span>Is there any charge for pickup?</span><div class="faq-icon-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2b1b9a" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-content"><div class="faq-inner-text">To sustain fuel, driver allowances, and logistics, we request a minimal voluntary fee depending on your location and item volume. This ensures NGO funds are not diverted.</div></div></div>
+          <div class="faq-item"><button class="faq-trigger"><span>How long does it take for pickup?</span><div class="faq-icon-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2b1b9a" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-content"><div class="faq-inner-text">Once scheduled, the pickup executive visits within 48-72 hours. You can select a preferred time slot when submitting the request.</div></div></div>
+          <div class="faq-item"><button class="faq-trigger"><span>Is there any specific time for delivery?</span><div class="faq-icon-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2b1b9a" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-content"><div class="faq-inner-text">Standard collections occur between 9:00 AM and 6:30 PM on your selected day. Our representative will call you 1 hour before arrival.</div></div></div>
+          <div class="faq-item"><button class="faq-trigger"><span>What is the easiest option for delivery?</span><div class="faq-icon-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2b1b9a" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-content"><div class="faq-inner-text">You can drop off items directly at any of our local offices (Mumbai, Pune, Sindhudurg) or book our digital home pickup - the most convenient choice.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DROP OFF LOCATIONS -->
+<section class="locations-section" id="locations">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:20px;"><span class="section-subtitle">Drop-Off Locations</span><h2 class="section-title">Find a <span>Drop Center</span></h2></div>
+
+    <!-- Return banner: shown automatically if the user came back after opening a form -->
+    <div id="returnBanner">
+      <div class="banner-text" id="returnBannerText">
+        <strong>Welcome back!</strong> If you submitted the form for <strong id="returnBannerLoc">this location</strong>, click below to unlock directions.
+      </div>
+      <button id="returnUnlockBtn"><i class="fa-solid fa-lock-open"></i> Unlock &amp; Show Directions</button>
+      <button class="banner-dismiss" id="returnDismissBtn">Dismiss</button>
+    </div>
+
+    <div class="locations-tabs">
+      <button class="tab-btn active" data-filter="all">All</button>
+      <button class="tab-btn" data-filter="maharashtra">Maharashtra</button>
+      <button class="tab-btn" data-filter="gujarat">Gujarat</button>
+      <button class="tab-btn" data-filter="madhyapradesh">MP</button>
+      <button class="tab-btn" data-filter="tamilnadu">Tamil Nadu</button>
+      <button class="tab-btn" data-filter="haryana">Haryana</button>
+      <button class="tab-btn" data-filter="karnataka">Karnataka</button>
+      <button class="tab-btn" data-filter="westbengal">West Bengal</button>
+      <button class="tab-btn" data-filter="telangana">Telangana</button>
+      <button class="tab-btn" data-filter="kerala">Kerala</button>
+    </div>
+    <div class="locations-grid" id="locationsGrid">
+      <div class="location-card" data-id="anandvan" data-city="gujarat" data-name="Anandvan Ashram" data-map="https://maps.google.com/?q=Karutha+Trust+Dadhwada+Mandvi+Surat+394160" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Anandvan Ashram</h3><p>Mandvi, Gujarat</p></div></div>
+        <div class="loc-body">Taluka Mandvi, District Surat - 394160</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="vidyalaxmi" data-city="gujarat" data-name="Vidya Laxmi Kanya Chhatralay" data-map="https://maps.google.com/?q=Kanjan+Ranchhod+Valsad+396055" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Vidya Laxmi Kanya Chhatralay</h3><p>Valsad, Gujarat</p></div></div>
+        <div class="loc-body">Taluka District - Valsad - 396055</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="ircds" data-city="tamilnadu" data-name="IRCDS Ashram" data-map="https://maps.google.com/?q=78-E+Madurai+Road+Sivagangai+630561" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>IRCDS Ashram</h3><p>Sivagangai, Tamil Nadu</p></div></div>
+        <div class="loc-body">Tamil Nadu - 630561</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="sagar" data-city="madhyapradesh" data-name="Sagar Samajik Vikas Sanstha" data-map="https://maps.google.com/?q=Chaitnya+Dham+Nandbagh+Indore+452001" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Sagar Samajik Vikas Sanstha</h3><p>Indore, MP</p></div></div>
+        <div class="loc-body">Madhya Pradesh - 452001</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="radhakrishna" data-city="haryana" data-name="Radhakrishna Bal Ashram" data-map="https://maps.google.com/?q=Ward+No+05+Shiv+Colony+Naraingarh+134203" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Radhakrishna Bal Ashram</h3><p>Ambala, Haryana</p></div></div>
+        <div class="loc-body">Haryana - 134203</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="homeoffaith" data-city="karnataka" data-name="Home of Faith Charitable Trust" data-map="https://maps.google.com/?q=93+Maruthi+Meadows+Kothanur+Bengaluru+560077" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Home of Faith Charitable Trust</h3><p>Kothanur, Karnataka</p></div></div>
+        <div class="loc-body">Bengaluru - 560077</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="sankskar" data-city="maharashtra" data-name="Sankskar Vastigruh" data-map="https://maps.google.com/?q=Rashin+Ahmednagar+414403" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Sankskar Vastigruh</h3><p>Ahilyanagar, Maharashtra</p></div></div>
+        <div class="loc-body">Tel-Karjat, Dist - Ahmednagar Pin Code - 414403</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="sanjeevani" data-city="karnataka" data-name="Sanjeevani Foundation" data-map="https://maps.google.com/?q=Mangasule+Nagar+Chikodi+Belgaum+591201" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Sanjeevani Foundation</h3><p>Belgaum, Karnataka</p></div></div>
+        <div class="loc-body">Belgaum - 591201</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="sivasram" data-city="westbengal" data-name="Sivasram" data-map="https://maps.google.com/?q=Uttarpara+Hooghly+712258" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Sivasram</h3><p>Hoogly, West Bengal</p></div></div>
+        <div class="loc-body">Uttarpara Hooghly - 712258</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="shrichaya" data-city="maharashtra" data-name="Shrichaya Balgruha" data-map="https://maps.google.com/?q=LIC+Colony+Wardha+442001" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Shrichaya Balgruha</h3><p>Wardha, Maharashtra</p></div></div>
+        <div class="loc-body">Aalodi, Wardha - 442001</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="aadarana" data-city="telangana" data-name="Aadarana Trust" data-map="https://maps.google.com/?q=Abhyudaya+Nagar+Kismatpur+Hyderabad+500086" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Aadarana Trust</h3><p>Hyderabad, Telangana</p></div></div>
+        <div class="loc-body">Hyderabad - 500086</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="sabkamalik" data-city="maharashtra" data-name="Sabka Malik Ek Pratishthan" data-map="https://maps.google.com/?q=Rui+Shirdi+423109" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Sabka Malik Ek Pratishthan</h3><p>Shirdi, Maharashtra</p></div></div>
+        <div class="loc-body">Taluka Rahata,Shirdi - 423109</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="pragathi" data-city="kerala" data-name="Pragathi Balabhavan" data-map="https://maps.google.com/?q=Thirrkariyoor+Kothamangalam+686692" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Pragathi Balabhavan</h3><p>Ernakulum, Kerala</p></div></div>
+        <div class="loc-body">Kothamangalam, Ernakulum - 686692</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="jaikishan" data-city="maharashtra" data-name="Jai Kishan Shikshan Sanstha" data-map="https://maps.google.com/?q=Pruthvi+Nagar+Chhatrapati+Sambhajinagar+431010" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Jai Kishan Shikshan Sanstha</h3><p>Chattrapati Sambhaji Nagar, MH</p></div></div>
+        <div class="loc-body">Chhatrapati Sambhajinagar - 431010</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+      <div class="location-card" data-id="nirmitee" data-city="maharashtra" data-name="Nirmitee Pratishthan Sevaashram" data-map="https://maps.google.com/?q=Brahmanath+Yelamb+Beed+413249" onclick="handleLocationClick(this)">
+        <div class="loc-header"><div class="loc-pin-box"><i class="fa-solid fa-location-dot"></i></div><div class="loc-title"><h3>Nirmitee Pratishthan Sevaashram</h3><p>Beed, Maharashtra</p></div></div>
+        <div class="loc-body">Taluka Shirur Kasar, District Beed - 413249</div>
+        <a class="btn-directions" href="#"><i class="fa-solid fa-arrow-right"></i> Directions</a>
+      </div>
+    </div>
+    <div class="locations-more-wrap"><button class="read-more-btn" id="locationsReadMore">Read More Locations</button></div>
+  </div>
+</section>
+
+<!-- OFFICE MODAL -->
+<div id="officeModal" class="modal" onclick="closeModal()"><div class="modal-box" onclick="event.stopPropagation()"><button onclick="closeModal()" class="modal-close"><i class="fa-solid fa-xmark"></i></button><h3 style="display:flex;gap:8px;align-items:center;margin-bottom:16px;"><i class="fa-solid fa-building-flag" style="color:#ec6803;"></i> Kokan NGO India Offices</h3><div style="display:flex;flex-direction:column;gap:14px;"><div style="padding:12px;background:#f8fafc;border-radius:10px;"><h4 style="font-size:15px;display:flex;gap:8px;"><span style="background:#ec6803;width:10px;height:10px;border-radius:50%;display:inline-block;"></span> Mumbai (HQ)</h4><p style="font-size:13px;color:#64748b;padding-left:20px;">3rd Floor, Laxmi Building, Dadar East, Mumbai - 400014</p></div><div style="padding:12px;background:#f8fafc;border-radius:10px;"><h4 style="font-size:15px;display:flex;gap:8px;"><span style="background:#ec6803;width:10px;height:10px;border-radius:50%;display:inline-block;"></span> Pune Office</h4><p style="font-size:13px;color:#64748b;padding-left:20px;">505, Kumar Surabhi, Pune Satara Road, Swargate, Pune - 411009</p></div><div style="padding:12px;background:#f8fafc;border-radius:10px;"><h4 style="font-size:15px;display:flex;gap:8px;"><span style="background:#ec6803;width:10px;height:10px;border-radius:50%;display:inline-block;"></span> Sindhudurg Office</h4><p style="font-size:13px;color:#64748b;padding-left:20px;">2550, Survey No. 82/36, Mangaon Bamboo Cluster, Kudal - 416519</p></div></div><div style="display:flex;gap:12px;margin-top:24px;"><a href="mailto:admin@kokanngo.org" class="btn-pickup" style="flex:1;justify-content:center;padding:10px;"><i class="fa-regular fa-envelope"></i> Email NGO</a><button onclick="closeModal()" class="btn-outline" style="flex:1;justify-content:center;padding:10px;">Close</button></div></div></div>
+
+<!-- FORM INSTRUCTION MODAL -->
+<div id="formModal" class="modal" onclick="closeFormModal()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button onclick="closeFormModal()" class="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="form-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+    <h3>Unlock This Location</h3>
+    <div class="form-location-name" id="formModalLocationName">Location</div>
+    <p class="form-instruction">To view directions for this drop-off center, please complete the short form first.</p>
+    <div class="form-steps">
+      <ol>
+        <li><i class="fa-solid fa-arrow-right"></i> Click <strong>"Continue to Form"</strong> below. This page will be replaced by the Google Form.</li>
+        <li><i class="fa-solid fa-check"></i> Fill in the details and submit the form.</li>
+        <li><i class="fa-solid fa-arrow-left"></i> Press the <strong>Back button</strong> in your browser to return here. The location will unlock automatically.</li>
+      </ol>
+    </div>
+    <div class="form-actions">
+      <button class="btn-form-open" id="openFormBtn"><i class="fa-solid fa-arrow-right"></i> Continue to Form</button>
+      <button class="btn-form-cancel" onclick="closeFormModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="toast">Action Message</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+  </div>
+      <!-- #page -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   Unlimited Elements Scripts  --> 
+
+
+          
+
+
+
+
+
+
+   
+
+  </main>
+
+<!-- Footer -->
+  <footer class="kn-footer">
+    <div class="kn-container">
+      <div class="kn-footer-grid">
+        <div class="kn-footer-col">
+          <h3>Organization</h3>
+          <ul>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="annual-report.html">Annual Reports</a></li>
+            <li><a href="compliance.html">Compliance &amp; 80G</a></li>
+            <li><a href="bank_details.html">Bank Details &amp; FCRA</a></li>
+            <li><a href="great_place_to_work.html">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Campaigns</h3>
+          <ul>
+            <li><a href="school_kit.html">School Kit Campaign</a></li>
+            <li><a href="saksham.html">Project Saksham</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="sulochana.html">Project Sulochana</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-col">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund_cancellation.html">Refund Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy</a></li>
+          </ul>
+        </div>
+
+        <div class="kn-footer-contact">
+          <strong>Kokan NGO India</strong>
+          <span>Helpline: <a href="tel:+9102249737396">+91-022 4973 7396</a> · <a href="https://wa.me/917709585110" target="_blank" rel="noopener">+91-77095 85110</a></span>
+          <span>Email: <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a></span>
+          <span>Volunteers: <a href="mailto:volunteers@kokanngo.org">volunteers@kokanngo.org</a></span>
+          <a href="contactus.html#offices" class="kn-footer-cities">
+            <i class="fa-solid fa-location-dot"></i> Mumbai · Pune · Sindhudurg · Delhi NCR <i class="fa-solid fa-arrow-right" style="font-size:0.7rem;"></i>
+          </a>
+          <div class="kn-socials">
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="kn-footer-caution">
+        <strong>Caution Notice:</strong> Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels.
+      </div>
+
+      <div class="kn-footer-bottom">
+        <div class="kn-footer-bottom-brand">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO India">
+          <span>© 2026 Kokan NGO India. All Rights Reserved.</span>
+        </div>
+        <div style="display:flex;gap:1.15rem;flex-wrap:wrap;align-items:center;">
+          <a href="certificates.html" style="color:var(--kn-yellow);font-weight:700;">80G / 12AB / FCRA / CSR-1</a>
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" style="color:var(--kn-on-dark);">10BD / 80G Form</a>
+          <a href="donation.html" style="color:var(--kn-yellow);font-weight:700;">Donate Now →</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/917709585110" target="_blank" rel="noopener" class="kn-whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <button type="button" class="kn-back-top" id="knBackTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
